@@ -10,10 +10,10 @@ eleventyComputed:
   title: "{{ schematic.name }}"
   description: "{{ schematic.description }}"
 ---
-<article class="schematic">
-  <p class="eyebrow"><a href="{{ '/schematics/' | url }}">Schematics</a></p>
-  <h1>{{ schematic.name }}</h1>
-  <p class="lede">{{ schematic.description }}</p>
+<article>
+  <p class="eyebrow mt0"><a href="{{ '/schematics/' | url }}">Schematics</a></p>
+  <h1 class="f1 mt2 mb0">{{ schematic.name }}</h1>
+  <p class="lede measure-wide f3 muted mt3">{{ schematic.description }}</p>
 
   {% if schematic.tags and schematic.tags.length %}
   <ul class="tag-list" aria-label="Tags">
@@ -51,20 +51,20 @@ eleventyComputed:
   </dl>
 
   {% if schematic.makes %}
-  <section>
-    <h2>Makes</h2>
-    <p>
+  <section class="mt4">
+    <h2 class="f2 mb0">Makes</h2>
+    <p class="mt2">
       <a href="{{ ('/items/' + schematic.makes.slug + '/') | url }}">{{ schematic.makes.name }}</a>
     </p>
   </section>
   {% endif %}
 
   {% if schematic.sourceId %}
-  <section>
-    <h2>Source</h2>
+  <section class="mt4">
+    <h2 class="f2 mb0">Source</h2>
     {% for resource in resources %}
       {% if resource.id == schematic.sourceId %}
-    <p>
+    <p class="mt2">
       <a href="{{ resource.url }}">{{ resource.name }}</a>
       {% if resource.description %}<span class="muted"> — {{ resource.description }}</span>{% endif %}
     </p>
@@ -73,11 +73,11 @@ eleventyComputed:
   </section>
   {% endif %}
 
-  <section>
-    <h2>Components</h2>
+  <section class="mt4">
+    <h2 class="f2 mb0">Components</h2>
     <ul class="component-list">
       {% for component in schematic.components %}
-      <li>
+      <li class="pv3 bb">
         <span class="component-qty">{% if component.unit %}{{ component.quantity }}{{ component.unit }} of{% else %}{{ component.quantity }} ×{% endif %}</span>
         <a href="{{ ('/items/' + component.slug + '/') | url }}">{{ component.name }}</a>
       </li>
@@ -85,9 +85,9 @@ eleventyComputed:
     </ul>
   </section>
 
-  <section>
-    <h2>Verbatim</h2>
-    <details>
+  <section class="mt4">
+    <h2 class="f2 mb0">Verbatim</h2>
+    <details class="mt2">
       <summary>Show original schematic text</summary>
       <pre class="verbatim">{{ schematic.verbatim }}</pre>
     </details>

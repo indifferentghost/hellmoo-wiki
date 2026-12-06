@@ -3,15 +3,15 @@ layout: layouts/base.njk
 title: Schematics
 description: Schematic reference pages.
 ---
-<h1>Schematics</h1>
-<p>Schematics are shard-backed reference records. Each component links to its object page.</p>
+<h1 class="f1 mt0">Schematics</h1>
+<p class="lede measure-wide muted">Schematics are shard-backed reference records. Each component links to its object page.</p>
 
 {% if schematics.length %}
 <ul class="record-list">
   {% for schematic in schematics %}
-  <li class="record-list-item">
+  <li class="record-list-item pv3 bb">
     <a class="record-link" href="{{ ('/schematics/' + schematic.id + '/') | url }}">{{ schematic.name }}</a>
-    <p class="muted">{{ schematic.description }}</p>
+    <p class="muted mt2 mb0">{{ schematic.description }}</p>
     <p class="record-meta">
       <span>v{{ schematic.version }}</span>
       <span>Updated {{ schematic.lastUpdated }}</span>

@@ -8,13 +8,13 @@
     <link rel="stylesheet" href="/assets/styles/main.css">
     <script type="module" src="/assets/scripts/main.ts"></script>
   </head>
-  <body>
+  <body class="serif lh-copy">
     <a class="skip-link" href="#content">Skip to content</a>
-    <header class="site-header">
-      <div class="wrap">
-        <p class="site-title"><a href="{{ '/' | url }}">{{ site.name }}</a></p>
+    <header class="bb bg-surface">
+      <div class="wrap pv4 flex flex-wrap items-baseline justify-between gap-4">
+        <p class="mt0 mb0 f3 fw7"><a class="link-plain" href="{{ '/' | url }}">{{ site.name }}</a></p>
         <nav aria-label="Primary">
-          <ul class="nav">
+          <ul class="list pa0 flex flex-wrap gap-4">
             <li><a href="{{ '/' | url }}">Home</a></li>
             <li><a href="{{ '/items/' | url }}">Items</a></li>
             <li><a href="{{ '/recipes/' | url }}">Recipes</a></li>
@@ -24,13 +24,13 @@
       </div>
     </header>
 
-    <main id="content" class="wrap">
+    <main id="content" class="wrap pv5">
       {{ content | safe }}
     </main>
 
-    <footer class="site-footer">
+    <footer class="bt muted pv4">
       <div class="wrap">
-        <p>{{ site.description }}</p>
+        <p class="mt0 mb0">{{ site.description }}</p>
       </div>
     </footer>
   </body>

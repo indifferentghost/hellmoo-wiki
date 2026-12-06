@@ -3,33 +3,33 @@ layout: layouts/base.njk
 title: Home
 description: A community reference wiki for NeoHellmoo and other HellMOO forks.
 ---
-<h1>HellMOO Wiki</h1>
-<p class="lede">
+<h1 class="f1 mt0">HellMOO Wiki</h1>
+<p class="lede measure-wide f3 muted">
   A community reference wiki for <strong>NeoHellmoo</strong>, with room for other HellMOO/MOO forks.
   This site is being built as a shard-backed reference for objects, recipes, and schematics.
 </p>
 
-<section>
-  <h2>Reference sections</h2>
+<section class="mt4">
+  <h2 class="f2">Reference sections</h2>
   <ul class="card-list">
     <li class="card">
-      <h3><a href="{{ '/items/' | url }}">Items</a></h3>
-      <p>Objects and components referenced by recipes and schematics.</p>
+      <h3 class="mt0 mb0 f3"><a href="{{ '/items/' | url }}">Items</a></h3>
+      <p class="mt2 mb0 muted">Objects and components referenced by recipes and schematics.</p>
     </li>
     <li class="card">
-      <h3><a href="{{ '/recipes/' | url }}">Recipes</a></h3>
-      <p>Recipe lists with linked item inputs and outputs.</p>
+      <h3 class="mt0 mb0 f3"><a href="{{ '/recipes/' | url }}">Recipes</a></h3>
+      <p class="mt2 mb0 muted">Recipe lists with linked item inputs and outputs.</p>
     </li>
     <li class="card">
-      <h3><a href="{{ '/schematics/' | url }}">Schematics</a></h3>
-      <p>Schematic component lists with links to each required object.</p>
+      <h3 class="mt0 mb0 f3"><a href="{{ '/schematics/' | url }}">Schematics</a></h3>
+      <p class="mt2 mb0 muted">Schematic component lists with links to each required object.</p>
     </li>
   </ul>
 </section>
 
-<section>
-  <h2>Forks / connections</h2>
-  <div class="table-wrap">
+<section class="mt4">
+  <h2 class="f2">Forks / connections</h2>
+  <div class="table-wrap mt3">
     <table>
       <thead>
         <tr>
@@ -49,7 +49,7 @@ description: A community reference wiki for NeoHellmoo and other HellMOO forks.
             <span class="muted">No website</span>
             {% endif %}
           </td>
-          <td><code>{{ fork.connection }}</code></td>
+          <td><code class="mono f6">{{ fork.connection }}</code></td>
         </tr>
         {% endfor %}
       </tbody>

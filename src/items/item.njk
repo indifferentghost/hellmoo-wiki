@@ -10,10 +10,10 @@ eleventyComputed:
   title: "{{ item.name }}"
   description: "{{ item.description }}"
 ---
-<article class="item">
-  <p class="eyebrow"><a href="{{ '/items/' | url }}">Items</a></p>
-  <h1>{{ item.name }}</h1>
-  <p class="lede">{{ item.description }}</p>
+<article>
+  <p class="eyebrow mt0"><a href="{{ '/items/' | url }}">Items</a></p>
+  <h1 class="f1 mt2 mb0">{{ item.name }}</h1>
+  <p class="lede measure-wide f3 muted mt3">{{ item.description }}</p>
 
   <dl class="meta-grid">
     <div>
@@ -30,29 +30,29 @@ eleventyComputed:
     </div>
   </dl>
 
-  <section>
-    <h2>Produced by schematics</h2>
+  <section class="mt4">
+    <h2 class="f2 mb0">Produced by schematics</h2>
     <ul class="record-list">
       {% for schematic in schematics %}
         {% if schematic.makes and schematic.makes.slug == item.id %}
-      <li class="record-list-item">
+      <li class="record-list-item pv3 bb">
         <a class="record-link" href="{{ ('/schematics/' + schematic.id + '/') | url }}">{{ schematic.name }}</a>
-        <p class="muted">Produces {{ schematic.makes.name }}</p>
+        <p class="muted mt2 mb0">Produces {{ schematic.makes.name }}</p>
       </li>
         {% endif %}
       {% endfor %}
     </ul>
   </section>
 
-  <section>
-    <h2>Used in schematics</h2>
+  <section class="mt4">
+    <h2 class="f2 mb0">Used in schematics</h2>
     <ul class="record-list">
       {% for schematic in schematics %}
         {% for component in schematic.components %}
           {% if component.slug == item.id %}
-      <li class="record-list-item">
+      <li class="record-list-item pv3 bb">
         <a class="record-link" href="{{ ('/schematics/' + schematic.id + '/') | url }}">{{ schematic.name }}</a>
-        <p class="muted">Requires {% if component.unit %}{{ component.quantity }}{{ component.unit }} of {{ component.name }}{% else %}{{ component.quantity }} × {{ component.name }}{% endif %}</p>
+        <p class="muted mt2 mb0">Requires {% if component.unit %}{{ component.quantity }}{{ component.unit }} of {{ component.name }}{% else %}{{ component.quantity }} × {{ component.name }}{% endif %}</p>
       </li>
           {% endif %}
         {% endfor %}
@@ -61,9 +61,9 @@ eleventyComputed:
   </section>
 
   {% if item.verbatim %}
-  <section>
-    <h2>Verbatim</h2>
-    <details>
+  <section class="mt4">
+    <h2 class="f2 mb0">Verbatim</h2>
+    <details class="mt2">
       <summary>Show original text</summary>
       <pre class="verbatim">{{ item.verbatim }}</pre>
     </details>

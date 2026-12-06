@@ -2,7 +2,7 @@
 
 A community wiki for the **NeoHellmoo** fork. This wiki may also include information relevant to other HellMOO/MOO forks.
 
-> Status: scaffold only — site and content are coming next.
+> Status: site scaffold in place (11ty + Vite + HTMX) — shard-backed content is coming next.
 
 ## Forks / Connections
 
@@ -13,6 +13,16 @@ A community wiki for the **NeoHellmoo** fork. This wiki may also include informa
 | InfernoMOO | (no website) | `inferno.optiquest.org 7777` |
 
 Other forks may be documented here as the wiki grows.
+
+## Tech Stack
+
+- **[Eleventy (11ty)](https://www.11ty.dev/)** — static site generator (TypeScript config)
+- **[Vite](https://vite.dev/)** — asset bundling/dev server (managed by the Eleventy Vite plugin; Rolldown-powered in current Vite)
+- **[HTMX](https://htmx.org/)** — progressive interactivity for static pages/fragments
+- **[TypeScript](https://www.typescriptlang.org/)** — strict TS for config, data, and client scripts
+- **[Biome](https://biomejs.dev/)** — linting/formatting (strict, Airbnb-aligned)
+- **[Nub](https://github.com/nubjs/nub)** — package manager/runtime
+- **GitHub Pages** — static hosting via GitHub Actions (`.github/workflows/pages.yml`)
 
 ## Development
 
@@ -31,12 +41,34 @@ nub install
 ### Commands
 
 ```sh
-nub run start        # Run the entry point
+nub run dev          # Start Eleventy + Vite dev server
+nub run build        # Production build to _site/
+nub run preview      # Preview the built site
 nub run check        # Lint + format check (Biome)
 nub run check:fix    # Lint + format with auto-fixes (Biome)
 nub run lint         # Lint only
 nub run format       # Format files
 nub run typecheck    # TypeScript type check
+```
+
+For GitHub Pages project-site builds, the base path defaults to `/hellmoo/`. Override with `BASE_PATH=/` for local root builds when needed.
+
+## Project Structure
+
+```text
+src/
+  _data/           # Global typed data (site metadata, future shard loaders)
+  _includes/       # Layouts and shared components
+  assets/
+    scripts/       # Client TS (HTMX entry)
+    styles/        # CSS
+  items/           # Item/object reference pages
+  recipes/         # Recipe reference pages
+  schematics/      # Schematic reference pages
+  fragments/       # Static HTML fragments for HTMX swaps (planned)
+  index.njk        # Home page
+eleventy.config.ts # Eleventy + Vite plugin config
+ambient.d.ts       # Local type shims
 ```
 
 ## Code Quality

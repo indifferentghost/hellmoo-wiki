@@ -3,3 +3,7 @@ node_modules
 !.env.example
 *.log
 .DS_Store
+_site
+.11ty-vite
+dist
+

@@ -6,7 +6,7 @@ Guidance for coding agents working in this repository.
 
 - **Name:** `hellmoo`
 - **Purpose:** A community wiki for the **NeoHellmoo** fork, with notes that may also cover other HellMOO/MOO forks.
-- **Status:** Scaffold only. The site/content has not been started yet. **Continue to update this file as the project is built up.**
+- **Status:** Site scaffold in place (11ty + Vite + HTMX, GitHub Pages workflow). Shard-backed content/reference model is not built yet. **Continue to update this file as the project is built up.**
 
 ## Tooling (use Nub)
 
@@ -18,7 +18,9 @@ Common commands:
 nub install          # install dependencies
 nub add <pkg>        # add a dependency
 nub add -D <pkg>     # add a dev dependency
-nub run start        # run the entry point
+nub run dev          # Eleventy + Vite dev server
+nub run build        # production build to _site/
+nub run preview      # preview built output
 nub run check        # Biome lint + format check
 nub run check:fix    # Biome lint + format (write fixes)
 nub run lint         # Biome lint only
@@ -39,17 +41,37 @@ nub run typecheck    # TypeScript type check (tsc --noEmit)
 
 ## Project Structure
 
-Current (scaffold):
+Current:
 
 ```text
 .
-├── AGENTS.md        # Agent guidance (keep updated)
-├── README.md        # Project overview
-├── biome.json       # Biome lint/format configuration
-├── index.ts         # Entry point (placeholder)
-├── package.json     # Scripts and dependencies (nub)
-├── tsconfig.json    # Strict TypeScript configuration
-└── nub.lock         # Nub lockfile
+├── .github/workflows/pages.yml  # GitHub Pages build/deploy workflow
+├── src/
+│   ├── _data/                   # Global typed Eleventy data (site metadata)
+│   ├── _includes/layouts/       # Base Nunjucks layouts
+│   ├── assets/scripts/main.ts   # Client entry (HTMX import)
+│   ├── assets/styles/main.css   # Site styles
+│   ├── items/                   # Item/object pages
+│   ├── recipes/                 # Recipe pages
+│   ├── schematics/              # Schematic pages
+│   ├── fragments/               # Static HTMX fragment outputs (planned)
+│   └── index.njk                # Home page
+├── AGENTS.md                    # Agent guidance (keep updated)
+├── README.md                    # Project overview
+├── ambient.d.ts                 # Local type shims
+├── biome.json                   # Biome lint/format configuration
+├── eleventy.config.ts           # Eleventy + Vite plugin config
+├── index.ts                     # Legacy placeholder entry
+├── package.json                 # Scripts and dependencies (nub)
+├── tsconfig.json                # Strict TypeScript configuration
+└── nub.lock                     # Nub lockfile
 ```
+
+## Site/Build Notes
+
+- 11ty owns content generation; Vite (via `@11ty/eleventy-plugin-vite`) owns asset bundling/HMR. Vite manages its own bundler (Rolldown in current Vite).
+- GitHub Pages project base path defaults to `/hellmoo/` (`BASE_PATH` env overrides). Use Eleventy `url` filter for page links; keep Vite-handled asset paths plain (`/assets/...`) so Vite rewrites them with the base.
+- HTMX is loaded from `src/assets/scripts/main.ts` for progressive enhancement. Prefer static HTML/fragments (build-time generated) over client-only behavior.
+- Future content model: shard-backed Items/Recipes/Schematics where recipe/schematic component refs link to object pages and missing refs become stubs.
 
 When adding new tech, framework, tooling, or project structure, update `README.md` with the relevant tech/structure/commands (and update this file when agent workflow or conventions change).

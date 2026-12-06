@@ -3,7 +3,7 @@
     "module": "nodenext",
     "moduleResolution": "nodenext",
     "target": "es2024",
-    "lib": ["es2024"],
+    "lib": ["es2024", "DOM", "DOM.Iterable"],
     "types": ["node", "@nubjs/types"],
     "moduleDetection": "force",
     "allowImportingTsExtensions": true,
@@ -17,5 +17,6 @@
     "noUncheckedIndexedAccess": true,
     "exactOptionalPropertyTypes": true,
     "noEmit": true
-  }
+  },
+  "exclude": ["_site", ".11ty-vite", "dist", "node_modules"]
 }

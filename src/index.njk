@@ -1,0 +1,58 @@
+---
+layout: layouts/base.njk
+title: Home
+description: A community reference wiki for NeoHellmoo and other HellMOO forks.
+---
+<h1>HellMOO Wiki</h1>
+<p class="lede">
+  A community reference wiki for <strong>NeoHellmoo</strong>, with room for other HellMOO/MOO forks.
+  This site is being built as a shard-backed reference for objects, recipes, and schematics.
+</p>
+
+<section>
+  <h2>Reference sections</h2>
+  <ul class="card-list">
+    <li class="card">
+      <h3><a href="{{ '/items/' | url }}">Items</a></h3>
+      <p>Objects and components referenced by recipes and schematics.</p>
+    </li>
+    <li class="card">
+      <h3><a href="{{ '/recipes/' | url }}">Recipes</a></h3>
+      <p>Recipe lists with linked item inputs and outputs.</p>
+    </li>
+    <li class="card">
+      <h3><a href="{{ '/schematics/' | url }}">Schematics</a></h3>
+      <p>Schematic component lists with links to each required object.</p>
+    </li>
+  </ul>
+</section>
+
+<section>
+  <h2>Forks / connections</h2>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Fork</th>
+          <th>Website</th>
+          <th>Connection</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for fork in site.forks %}
+        <tr>
+          <td>{{ fork.name }}</td>
+          <td>
+            {% if fork.website %}
+            <a href="{{ fork.website }}">{{ fork.website }}</a>
+            {% else %}
+            <span class="muted">No website</span>
+            {% endif %}
+          </td>
+          <td><code>{{ fork.connection }}</code></td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</section>

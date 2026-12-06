@@ -1,4 +1,5 @@
 import { createRequire } from 'node:module';
+import path from 'node:path';
 import EleventyVitePlugin from '@11ty/eleventy-plugin-vite';
 
 type EleventyConfigApi = {
@@ -26,13 +27,15 @@ export default function eleventyConfig(eleventyConfigApi: EleventyConfigApi): vo
   eleventyConfigApi.addPlugin(EleventyVitePlugin, {
     viteOptions: {
       base: pathPrefix,
+      configFile: path.resolve('vite.config.ts'),
       build: {
-        // Vite handles bundling (Rolldown-powered in current Vite releases).
+        // Vite/Rolldown handles bundling.
         target: 'es2022',
       },
     },
   });
 
+  // Asset sources must be present in Eleventy output so the Vite plugin can resolve/bundle them.
   eleventyConfigApi.addPassthroughCopy('src/assets/styles');
   eleventyConfigApi.addPassthroughCopy('src/assets/scripts');
   eleventyConfigApi.addPassthroughCopy({ 'src/public': '.' });

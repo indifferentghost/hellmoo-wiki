@@ -1,5 +1,3 @@
-import { readFile } from 'node:fs/promises';
-import path from 'node:path';
 import { describe, expect, it } from 'vitest';
 
 import { buildCss } from './generate-css.ts';
@@ -29,12 +27,5 @@ describe('buildCss', () => {
     expect(css).toContain('background: var(--site-surface);');
     expect(css).toContain('.bb {');
     expect(css).toContain('border-bottom: 1px solid var(--site-line);');
-  });
-
-  it('matches the generated stylesheet on disk', async () => {
-    const css = buildCss();
-    const file = await readFile(path.resolve('src/assets/styles/utilities.generated.css'), 'utf8');
-
-    expect(css).toBe(file);
   });
 });

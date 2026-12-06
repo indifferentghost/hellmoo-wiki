@@ -3,7 +3,15 @@
   "version": "0.0.1",
   "type": "module",
   "packageManager": "nub@0.10.0",
+  "engines": {
+    "node": "26.14.0"
+  },
   "devEngines": {
+    "runtime": {
+      "name": "node",
+      "version": "26.14.0",
+      "onFail": "error"
+    },
     "packageManager": {
       "name": "nub",
       "version": "^0.10.0",
@@ -14,7 +22,6 @@
     "dev": "eleventy --serve --config=eleventy.config.ts",
     "build": "eleventy --config=eleventy.config.ts",
     "preview": "vite preview --outDir _site",
-    "css:generate": "nub scripts/generate-css.ts",
     "test": "vitest run",
     "start": "nub index.ts",
     "lint": "biome lint .",

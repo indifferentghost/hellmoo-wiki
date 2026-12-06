@@ -55,9 +55,9 @@ Current:
 │   ├── _includes/layouts/       # Base Nunjucks layouts
 │   ├── assets/scripts/main.ts   # Client entry (HTMX import)
 │   ├── assets/styles/main.css   # Site styles
-│   ├── items/                   # Unified object list + generated object pages
+│   ├── items/                   # Item list + generated item pages
 │   ├── recipes/                 # Recipe pages (planned)
-│   ├── schematics/              # Schematic index (links to unified object pages)
+│   ├── schematics/              # Schematic list + generated schematic pages
 │   ├── fragments/               # Static HTMX fragment outputs (planned)
 │   └── index.njk                # Home page
 ├── AGENTS.md                    # Agent guidance (keep updated)
@@ -77,6 +77,6 @@ Current:
 - GitHub Pages project base path defaults to `/hellmoo/` (`BASE_PATH` env overrides). Use Eleventy `url` filter for page links; keep Vite-handled asset paths plain (`/assets/...`) so Vite rewrites them with the base.
 - HTMX is loaded from `src/assets/scripts/main.ts` for progressive enhancement. Prefer static HTML/fragments (build-time generated) over client-only behavior.
 - Styling uses Open Props tokens plus a small Tachyons-style utility layer in `src/assets/styles/main.css` (imported/bundled by Vite).
-- Content model: shard-backed Items/Recipes/Schematics. Schematics/items are stored as GitHub flatfiles in `src/_data/*.json` with `version`, `added`, `lastUpdated`, extracted fields, `tags` (e.g. `unverified`), `sourceId` (resource ref), and `verbatim` source text. Schematic component/makes refs link to unified object pages (`/items/<slug>/`); missing refs should become stubs. Object pages combine item metadata and schematic details when a matching schematic record exists.
+- Content model: shard-backed Items/Recipes/Schematics stored as GitHub flatfiles in `src/_data/*.json` with `version`, `added`, `lastUpdated`, extracted fields, `tags` (e.g. `unverified`), `sourceId` (resource ref), and `verbatim` source text. Schematics and items have separate pages (`/schematics/<id>/`, `/items/<slug>/`); component/makes refs link to item pages. Missing refs should become stubs.
 
 When adding new tech, framework, tooling, or project structure, update `README.md` with the relevant tech/structure/commands (and update this file when agent workflow or conventions change).

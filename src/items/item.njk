@@ -11,7 +11,7 @@ eleventyComputed:
   description: "{{ item.description }}"
 ---
 <article>
-  <p class="eyebrow mt0"><a href="{{ '/items/' | url }}">Items</a>{% if item.kind == 'schematic' %} / <a href="{{ '/schematics/' | url }}">Schematics</a>{% endif %}</p>
+  <p class="eyebrow mt0"><a href="{{ '/items/' | url }}">Items</a></p>
   <h1 class="f1 mt2 mb0">{{ item.name }}</h1>
   <p class="lede measure-wide f3 muted mt3">{{ item.description }}</p>
 
@@ -52,64 +52,7 @@ eleventyComputed:
       <dt>Last updated</dt>
       <dd><time datetime="{{ item.lastUpdated }}">{{ item.lastUpdated }}</time></dd>
     </div>
-    {% for s in schematics %}
-      {% if s.id == item.id %}
-        {% if s.skill %}
-    <div>
-      <dt>Skill</dt>
-      <dd>{{ s.skill }}</dd>
-    </div>
-        {% endif %}
-        {% if s.workstation %}
-    <div>
-      <dt>Workstation</dt>
-      <dd>{{ s.workstation }}</dd>
-    </div>
-        {% endif %}
-      {% endif %}
-    {% endfor %}
   </dl>
-
-  {% for s in schematics %}
-    {% if s.id == item.id %}
-      {% if s.makes %}
-  <section class="mt4">
-    <h2 class="f2 mb0">Makes</h2>
-    <p class="mt2">
-      <a href="{{ ('/items/' + s.makes.slug + '/') | url }}">{{ s.makes.name }}</a>
-    </p>
-  </section>
-      {% endif %}
-
-      {% if s.components and s.components.length %}
-  <section class="mt4">
-    <h2 class="f2 mb0">Components</h2>
-    <ul class="component-list">
-      {% for component in s.components %}
-      <li class="pv3 bb">
-        <span class="component-qty">{% if component.unit %}{{ component.quantity }}{{ component.unit }} of{% else %}{{ component.quantity }} ×{% endif %}</span>
-        <a href="{{ ('/items/' + component.slug + '/') | url }}">{{ component.name }}</a>
-      </li>
-      {% endfor %}
-    </ul>
-  </section>
-      {% endif %}
-
-      {% if s.sourceId %}
-  <section class="mt4">
-    <h2 class="f2 mb0">Source</h2>
-        {% for resource in resources %}
-          {% if resource.id == s.sourceId %}
-    <p class="mt2">
-      <a href="{{ resource.url }}">{{ resource.name }}</a>
-      {% if resource.description %}<span class="muted"> — {{ resource.description }}</span>{% endif %}
-    </p>
-          {% endif %}
-        {% endfor %}
-  </section>
-      {% endif %}
-    {% endif %}
-  {% endfor %}
 
   <section class="mt4">
     <h2 class="f2 mb0">Produced by schematics</h2>
@@ -117,7 +60,7 @@ eleventyComputed:
       {% for s in schematics %}
         {% if s.makes and s.makes.slug == item.id %}
       <li class="record-list-item pv3 bb">
-        <a class="record-link" href="{{ ('/items/' + s.id + '/') | url }}">{{ s.name }}</a>
+        <a class="record-link" href="{{ ('/schematics/' + s.id + '/') | url }}">{{ s.name }}</a>
         <p class="muted mt2 mb0">Produces {{ s.makes.name }}</p>
       </li>
         {% endif %}
@@ -132,7 +75,7 @@ eleventyComputed:
         {% for component in s.components %}
           {% if component.slug == item.id %}
       <li class="record-list-item pv3 bb">
-        <a class="record-link" href="{{ ('/items/' + s.id + '/') | url }}">{{ s.name }}</a>
+        <a class="record-link" href="{{ ('/schematics/' + s.id + '/') | url }}">{{ s.name }}</a>
         <p class="muted mt2 mb0">Requires {% if component.unit %}{{ component.quantity }}{{ component.unit }} of {{ component.name }}{% else %}{{ component.quantity }} × {{ component.name }}{% endif %}</p>
       </li>
           {% endif %}

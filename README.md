@@ -68,9 +68,9 @@ src/
   assets/
     scripts/       # Client TS (HTMX entry)
     styles/        # CSS
-  items/           # Unified object list + generated object pages
+  items/           # Item list + generated item pages
   recipes/         # Recipe reference pages (planned)
-  schematics/      # Schematic index (links to unified object pages)
+  schematics/      # Schematic list + generated schematic pages
   fragments/       # Static HTML fragments for HTMX swaps (planned)
   index.njk        # Home page
 eleventy.config.ts # Eleventy + Vite plugin config

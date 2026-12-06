@@ -28,9 +28,17 @@
       {{ content | safe }}
     </main>
 
-    <footer class="bt muted pv4">
-      <div class="wrap">
-        <p class="mt0 mb0">{{ site.description }}</p>
+    <footer class="bt pv4 bg-surface muted">
+      <div class="wrap footer-grid">
+        <div>
+          <p class="mt0 mb0 fw6" style="color: var(--stone-1);"><span class="term-green">$</span> {{ site.name }}</p>
+          <p class="mt2 mb0 f6">{{ site.description }}</p>
+        </div>
+        <div class="f6">
+          <p class="mt0 mb0"><span class="footer-label">notice</span> AI-assisted reference; verify against in-game or shard sources.</p>
+          <p class="mt2 mb0"><span class="footer-label">affiliation</span> NeoHellMOO is not affiliated with this site.</p>
+          <p class="mt2 mb0"><span class="footer-label">build</span> v{{ build.version }} · {{ build.generatedAt }}</p>
+        </div>
       </div>
     </footer>
   </body>

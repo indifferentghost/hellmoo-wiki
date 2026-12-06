@@ -1,14 +1,28 @@
+import { createRequire } from 'node:module';
 import EleventyVitePlugin from '@11ty/eleventy-plugin-vite';
 
 type EleventyConfigApi = {
   addPlugin: (plugin: unknown, options?: Record<string, unknown>) => void;
   addPassthroughCopy: (copy: string | Record<string, string>) => void;
   addWatchTarget: (target: string) => void;
+  addGlobalData: (name: string, data: unknown) => void;
 };
+
+type PackageJson = {
+  version: string;
+};
+
+const require = createRequire(import.meta.url);
+const pkg = require('./package.json') as PackageJson;
 
 const pathPrefix = process.env.BASE_PATH ?? '/hellmoo/';
 
 export default function eleventyConfig(eleventyConfigApi: EleventyConfigApi): void {
+  eleventyConfigApi.addGlobalData('build', {
+    generatedAt: new Date().toISOString().slice(0, 10),
+    version: pkg.version,
+  });
+
   eleventyConfigApi.addPlugin(EleventyVitePlugin, {
     viteOptions: {
       base: pathPrefix,

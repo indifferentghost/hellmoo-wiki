@@ -48,7 +48,7 @@ Current:
 ├── .github/workflows/pages.yml  # GitHub Pages build/deploy workflow
 ├── src/
 │   ├── _data/                   # Global typed Eleventy data (site metadata)
-│   │   ├── site.ts              # Site metadata/forks
+│   │   ├── site.json            # Site metadata/forks
 │   │   ├── schematics.json      # Schematic flatfile (source records)
 │   │   ├── items.json           # Item/object flatfile (source records)
 │   │   └── resources.json       # Source/resource entries (e.g. MaiMai's Black Book)

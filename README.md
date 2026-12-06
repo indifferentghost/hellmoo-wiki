@@ -46,6 +46,7 @@ nub install
 nub run dev          # Start Eleventy + Vite dev server
 nub run build        # Production build to _site/
 nub run preview      # Preview the built site
+nub run css:generate # Regenerate utility CSS
 nub run check        # Lint + format check (Biome)
 nub run check:fix    # Lint + format with auto-fixes (Biome)
 nub run lint         # Lint only

@@ -60,6 +60,8 @@ Current:
 │   ├── schematics/              # Schematic list + generated schematic pages
 │   ├── fragments/               # Static HTMX fragment outputs (planned)
 │   └── index.njk                # Home page
+├── scripts/
+│   └── generate-css.ts          # Generates utility CSS (Open Props + Tachyons-style)
 ├── AGENTS.md                    # Agent guidance (keep updated)
 ├── README.md                    # Project overview
 ├── ambient.d.ts                 # Local type shims
@@ -76,7 +78,7 @@ Current:
 - 11ty owns content generation; Vite (via `@11ty/eleventy-plugin-vite`) owns asset bundling/HMR. Vite manages its own bundler (Rolldown in current Vite).
 - GitHub Pages project base path defaults to `/hellmoo/` (`BASE_PATH` env overrides). Use Eleventy `url` filter for page links; keep Vite-handled asset paths plain (`/assets/...`) so Vite rewrites them with the base.
 - HTMX is loaded from `src/assets/scripts/main.ts` for progressive enhancement. Prefer static HTML/fragments (build-time generated) over client-only behavior.
-- Styling uses Open Props tokens plus a small Tachyons-style utility layer in `src/assets/styles/main.css` (imported/bundled by Vite).
+- Styling uses Open Props tokens plus a small Tachyons-style utility layer. `scripts/generate-css.ts` generates `src/assets/styles/utilities.generated.css`; `src/assets/styles/main.css` imports it and contains theme/base/component styles. Regenerate with `nub run css:generate`.
 - Content model: shard-backed Items/Recipes/Schematics stored as GitHub flatfiles in `src/_data/*.json` with `version`, `added`, `lastUpdated`, extracted fields, `tags` (e.g. `unverified`), `sourceId` (resource ref), and `verbatim` source text. Schematics and items have separate pages (`/schematics/<id>/`, `/items/<slug>/`); component/makes refs link to item pages. Missing refs should become stubs.
 
 When adding new tech, framework, tooling, or project structure, update `README.md` with the relevant tech/structure/commands (and update this file when agent workflow or conventions change).

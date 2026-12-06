@@ -14,6 +14,8 @@
     "dev": "eleventy --serve --config=eleventy.config.ts",
     "build": "eleventy --config=eleventy.config.ts",
     "preview": "vite preview --outDir _site",
+    "css:generate": "nub scripts/generate-css.ts",
+    "test": "vitest run",
     "start": "nub index.ts",
     "lint": "biome lint .",
     "lint:fix": "biome lint --write .",
@@ -30,7 +32,8 @@
     "@nubjs/types": ">=0.4.13 <=0.10.0",
     "@types/node": "^26",
     "typescript": "^7",
-    "vite": "^8.4.1"
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
   },
   "dependencies": {
     "htmx.org": "^2.0.11",

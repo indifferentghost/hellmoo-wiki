@@ -5,6 +5,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "12mm Pistol",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -14,6 +15,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "Actuated Valve",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -23,6 +25,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "Advanced Firing Mechanism",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -32,6 +35,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "AK-7 Rifle",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -41,6 +45,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "Aluminum Plate",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -50,6 +55,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "Aluminum Thermos",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -59,6 +65,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "AR-17 Rifle",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -68,6 +75,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "Assegai",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -77,6 +85,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "Bag of High Quality Nanotubes",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -86,6 +95,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "Bag of Salt",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -95,6 +105,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "Blacklash",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -104,6 +115,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "Blue Tamagotchi",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -113,6 +125,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "Boss Springsteel",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -122,6 +135,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "Brick of Quick-Mold Plastic",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -131,6 +145,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "Broken Battery Pack",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -140,6 +155,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "Broken LCD",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -149,6 +165,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "Broken Toaster",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -158,6 +175,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "Bruce Springsteel",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -167,6 +185,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "Butane Canister",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -176,6 +195,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "Capacitor",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -185,6 +205,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "Ceramic Plate",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -194,6 +215,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "Class III Laser",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -203,6 +225,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "Combustor Hammer",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -212,6 +235,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "Desolator",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -221,8 +245,21 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "Desolator Body",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
+  },
+  {
+    "id": "schematic-proton-pack",
+    "version": 1,
+    "added": "2026-12-06",
+    "lastUpdated": "2026-12-06",
+    "name": "Diagram for a Proton Pack",
+    "kind": "schematic",
+    "description": "A marker-inscribed set of instructions on a faded patch of cement-colored cloth on how to make a ghost-busting machine.",
+    "verbatim": "'diagram for a proton pack'.\nA marker-inscribed set of instructions on a faded patch of cement-colored cloth on how to make a ghost-busting machine.\nIt tells you how to make a generic proton pack with the following components:\n    3 - bags of salt\n    3 - iron bars\n    2 - LEDs\n    2 - rusted radiators\n    1 - spraycan\n    1 - actuated valve\n    1 - broken toaster\n    1 - plastic tubing\n    1 - steel pipe cap\n    1 - aluminum plate\n    1 - reinforced flex tube\n    1 - Mk I PK trap\n    1 - aluminum thermos\nMaking this would take expertise in craft and expertise in science.\nYou realize you'd have to make this on a particle accelerator bench.",
+    "tags": ["unverified"],
+    "sourceId": "maimais-black-book"
   },
   {
     "id": "diode",
@@ -230,6 +267,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "Diode",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -239,6 +277,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "Electrical Cord",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -248,6 +287,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "Electromagnetic Dissipation Assembly",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -257,6 +297,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "Energy Array",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -266,6 +307,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "Fire Control Circuitry",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -275,6 +317,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "Firearm Sight Assembly",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -284,6 +327,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "Firearm Trigger Assembly",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -293,6 +337,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "Firing Activation System",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -302,6 +347,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "Flash Whip",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -311,6 +357,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "Force Shock Absorption Assembly",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -320,6 +367,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "Gasoline",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -329,6 +377,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "Generic Proton Pack",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -338,6 +387,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "Glass Tube",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -347,6 +397,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "Gold Wire",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -356,6 +407,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "Grindwheel",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -365,6 +417,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "Heat Dissipation Assembly",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -374,6 +427,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "Heat-Resistant Metal",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -383,6 +437,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "Iron Bar",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -392,6 +447,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "Keypad Circuit",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -401,6 +457,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "Large Scythe",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -410,6 +467,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "Laser Focusing Array",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -419,6 +477,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "LED",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -428,6 +487,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "Length of Springsteel",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -437,6 +497,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "Long Steel Pipe",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -446,6 +507,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "Magnetic Containment System",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -455,6 +517,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "Mk I PK Trap",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -464,6 +527,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "Multi-Chip Module I",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -473,6 +537,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "Multi-Chip Module II",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -482,6 +547,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "Nanopacitor",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -491,6 +557,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "O-Ring",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -500,6 +567,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "Pair of Edison Gauntlets",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -509,6 +577,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "Pair of Tesla Gauntlets",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -518,6 +587,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "Piston Hammer",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -527,6 +597,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "Plasma Pre-Charge System",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -536,6 +607,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "Plasma Rifle",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -545,6 +617,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "Plastic Tubing",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -554,6 +627,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "Plutonium Rod",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -563,6 +637,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "Portal Box",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -572,6 +647,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "Portal Box Frame",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -581,8 +657,93 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "Powergloves",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
+  },
+  {
+    "id": "schematic-boss-springsteel",
+    "version": 1,
+    "added": "2026-12-06",
+    "lastUpdated": "2026-12-06",
+    "name": "Protocol for a Boss Springsteel",
+    "kind": "schematic",
+    "description": "A sheet of paper with a bruce springsteel retempering process described on it.",
+    "verbatim": "'protocol for a boss springsteel'.\nA sheet of paper with a bruce springsteel retempering process described on it.\nIt tells you how to make a boss springsteel with the following components:\n    1 - bruce springsteel\n    1 - length of springsteel\n    1 - grindwheel\nMaking this would take serious expertise in craft.\nYou realize you'd have to make this on a blacksmith's forge.",
+    "tags": ["unverified"],
+    "sourceId": "maimais-black-book"
+  },
+  {
+    "id": "schematic-combustor-hammer",
+    "version": 1,
+    "added": "2026-12-06",
+    "lastUpdated": "2026-12-06",
+    "name": "Protocol for a Combustor Hammer",
+    "kind": "schematic",
+    "description": "A detailed schematic describing how to modify a piston hammer to use fuel.",
+    "verbatim": "'protocol for a combustor hammer'.\nA detailed schematic describing how to modify a piston hammer to use fuel.\nIt tells you how to make a combustor hammer with the following components:\n    1 - piston hammer\n    2 - butane canisters\n  5u of gasoline\nMaking this would take serious expertise in craft and good familiarity with science.\nYou realize you'd have to make this on an electronics workbench.",
+    "tags": ["unverified"],
+    "sourceId": "maimais-black-book"
+  },
+  {
+    "id": "schematic-flash-whip",
+    "version": 1,
+    "added": "2026-12-06",
+    "lastUpdated": "2026-12-06",
+    "name": "Protocol for a Flash Whip",
+    "kind": "schematic",
+    "description": "A complicated schematic with details on how to improve the generator inside of a blacklash.",
+    "verbatim": "'protocol for a flash whip'.\nA complicated schematic with details on how to improve the generator inside of a blacklash.\nIt tells you how to make a flash whip with the following components:\n    1 - blacklash\n    1 - shock generator\n    1 - broken battery pack\nMaking this would take good familiarity with craft.\nYou realize you'd have to make this on an electronics workbench.",
+    "tags": ["unverified"],
+    "sourceId": "maimais-black-book"
+  },
+  {
+    "id": "schematic-large-scythe",
+    "version": 1,
+    "added": "2026-12-06",
+    "lastUpdated": "2026-12-06",
+    "name": "Protocol for a Large Scythe",
+    "kind": "schematic",
+    "description": "A crumpled piece of paper that shows how to make a combat-worthy scythe.",
+    "verbatim": "'protocol for a large scythe'.\nA crumpled piece of paper that shows how to make a combat-worthy scythe.\nIt tells you how to make a large scythe with the following components:\n    1 - assegai\n    1 - rusty scythe\n    1 - grindwheel\nMaking this would take good familiarity with craft.\nYou realize you'd have to make this on a carpentry workbench.",
+    "tags": ["unverified"],
+    "sourceId": "maimais-black-book"
+  },
+  {
+    "id": "schematic-edison-gauntlets",
+    "version": 1,
+    "added": "2026-12-06",
+    "lastUpdated": "2026-12-06",
+    "name": "Protocol for a Pair of Edison Gauntlets",
+    "kind": "schematic",
+    "description": "A sheet of schematics in red ink, showing how to mold additional titanium to a pair of tesla gauntlets.",
+    "verbatim": "'protocol for a pair of edison gauntlets'.\nA sheet of schematics in red ink, showing how to mold additional titanium to a pair of tesla gauntlets.\nIt tells you how to make a pair of edison gauntlets with the following components:\n    1 - pair of tesla gauntlets\n    2 - titanium plates\nMaking this would take expertise in craft.\nYou realize you'd have to make this on a particle accelerator bench.",
+    "tags": ["unverified"],
+    "sourceId": "maimais-black-book"
+  },
+  {
+    "id": "schematic-viper-12mm-pistol",
+    "version": 1,
+    "added": "2026-12-06",
+    "lastUpdated": "2026-12-06",
+    "name": "Protocol for a Viper 12mm Pistol",
+    "kind": "schematic",
+    "description": "A set of blueprints describing how to modify a Hammerhead 12mm in to a Viper 12mm.",
+    "verbatim": "'protocol for a Viper 12mm pistol'.\nA set of blueprints describing how to modify a Hammerhead 12mm in to a Viper 12mm.\nIt tells you how to make a Viper 12mm automatic pistol with the following components:\n    1 - 12mm pistol\n    1 - firearm sight assembly\nMaking this would take good familiarity with craft.\nYou realize you'd have to make this on a gunsmith's workbench.",
+    "tags": ["unverified"],
+    "sourceId": "maimais-black-book"
+  },
+  {
+    "id": "schematic-ar-17-rifle",
+    "version": 1,
+    "added": "2026-12-06",
+    "lastUpdated": "2026-12-06",
+    "name": "Protocol for an AR-17 Rifle",
+    "kind": "schematic",
+    "description": "A sheet of blueprints describing how to modify an AK-7 rifle.",
+    "verbatim": "'protocol for an AR-17 rifle'.\nA sheet of blueprints describing how to modify an AK-7 rifle.\nIt tells you how to make an AR-17 rifle with the following components:\n    1 - AK-7 rifle\n    1 - short steel pipe\n    1 - firearm sight assembly\nMaking this would take good familiarity with craft.\nYou realize you'd have to make this on a gunsmith's workbench.",
+    "tags": ["unverified"],
+    "sourceId": "maimais-black-book"
   },
   {
     "id": "quartz-crystal",
@@ -590,6 +751,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "Quartz Crystal",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -599,6 +761,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "Reinforced Flex Tube",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -608,6 +771,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "Relay",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -617,6 +781,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "Rusted Radiator",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -626,8 +791,69 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "Rusty Scythe",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
+  },
+  {
+    "id": "schematic-portal-box",
+    "version": 1,
+    "added": "2026-12-06",
+    "lastUpdated": "2026-12-06",
+    "name": "Schematic for a Portal Box",
+    "kind": "schematic",
+    "description": "This series of papers explains, through no shortage of technical diagrams and jargon, how to fit a metal box with electronic hardware for generating portals within it.",
+    "verbatim": "'schematic for a portal box'.\nThis series of papers explains, through no shortage of technical diagrams and jargon, how to fit a metal box with electronic hardware for generating portals within it.\nIt tells you how to make a portal box with the following components:\n    1 - portal box frame\n    1 - titanium plate\n    2 - plutonium rods\n    6 - short lengths of copper wire\n    1 - tesla generator assembly\n    2 - class III lasers\n    2 - electromagnetic dissipation assemblies\n    1 - multi-chip module I\n    1 - multi-chip module II\n    6 - nanopacitors\n    5 - transistors\n    4 - diodes\n    2 - transformers\n    1 - bag of high quality nanotubes\n    2 - superconductor rings\n    1 - electrical cord\n    1 - blue tamagotchi\n    1 - keypad circuit\n    1 - broken LCD\nMaking this would take serious expertise in craft, good familiarity with hack, and a complete mastery of science.\nYou realize you'd have to make this on a particle accelerator bench.",
+    "tags": ["unverified"],
+    "sourceId": "maimais-black-book"
+  },
+  {
+    "id": "schematic-tesla-gauntlets",
+    "version": 1,
+    "added": "2026-12-06",
+    "lastUpdated": "2026-12-06",
+    "name": "Schematic for Tesla Gauntlets",
+    "kind": "schematic",
+    "description": "A schematic detailing how to make a pair of electrified gauntlets.",
+    "verbatim": "'schematic for tesla gauntlets'.\nA schematic detailing how to make a pair of electrified gauntlets.\nIt tells you how to make a pair of tesla gauntlets with the following components:\n    2 - electromagnetic dissipation assemblies\n    8 - titanium plates\n    2 - powergloves\n    1 - tesla generator assembly\nMaking this would take expertise in craft and expertise in science.\nYou realize you'd have to make this on a particle accelerator bench.",
+    "tags": ["unverified"],
+    "sourceId": "maimais-black-book"
+  },
+  {
+    "id": "schematic-desolator",
+    "version": 1,
+    "added": "2026-12-06",
+    "lastUpdated": "2026-12-06",
+    "name": "Schematics for a Desolator",
+    "kind": "schematic",
+    "description": "An intricate set of blueprints for the desolator weaponized emission cannon.",
+    "verbatim": "'schematics for a desolator'.\nAn intricate set of blueprints for the desolator weaponized emission cannon.\nIt tells you how to make a desolator with the following components:\n    4 - energy arrays\n    3 - gold wires\n    2 - bricks of quick-mold plastic\n    2 - keypad circuits\n    1 - laser focusing array\n    1 - desolator body\n    1 - advanced firing mechanism\n    1 - broken LCD\nMaking this would take massive expertise in craft and a complete mastery of science.\nYou realize you'd have to make this on a particle accelerator bench.",
+    "tags": ["unverified"],
+    "sourceId": "maimais-black-book"
+  },
+  {
+    "id": "schematic-plasma-rifle",
+    "version": 1,
+    "added": "2026-12-06",
+    "lastUpdated": "2026-12-06",
+    "name": "Schematics for a Plasma Rifle",
+    "kind": "schematic",
+    "description": "Near-incomprehensible metal-imprinted schematics that document the creation of a phased plasma weapon.",
+    "verbatim": "'schematics for a plasma rifle'.\nNear-incomprehensible metal-imprinted schematics that document the creation of a phased plasma weapon.\nIt tells you how to make a plasma rifle with the following components:\n    1 - fire control circuitry\n    1 - firing activation system\n    1 - heat dissipation assembly\n    1 - heat-resistant metal\n    1 - magnetic containment system\n    1 - plasma pre-charge system\nMaking this would take serious expertise in craft, good familiarity with rifles, and serious expertise in science.\nYou realize you'd have to make this on a particle accelerator bench.",
+    "tags": ["unverified"],
+    "sourceId": "maimais-black-book"
+  },
+  {
+    "id": "schematic-tesla-rifle",
+    "version": 1,
+    "added": "2026-12-06",
+    "lastUpdated": "2026-12-06",
+    "name": "Schematics for a Tesla Rifle",
+    "kind": "schematic",
+    "description": "A sheet of blueprints for an advanced electricity-discharging mechanism.",
+    "verbatim": "'schematics for a tesla rifle'.\nA sheet of blueprints for an advanced electricity-discharging mechanism.\nIt tells you how to make a tesla rifle with the following components:\n   10 - capacitors\n   10 - transistors\n   10 - relays\n   10 - diodes\n   10 - quartz crystals\n    4 - glass tubes\n    4 - o-rings\n    4 - gold wires\n    4 - short lengths of copper wire\n    3 - electromagnetic dissipation assemblies\n    3 - tesla generator assemblies\n    2 - short steel pipes\n    1 - grindwheel\n    1 - ceramic plate\n    1 - brick of quick-mold plastic\n    1 - long steel pipe\n    1 - superconductor ring\n    1 - class III laser\n    1 - firearm trigger assembly\n    1 - force shock absorption assembly\nMaking this would take serious expertise in craft, serious expertise in science, and a little knowledge of rifles.\nYou realize you'd have to make this on a particle accelerator bench.",
+    "tags": ["unverified"],
+    "sourceId": "maimais-black-book"
   },
   {
     "id": "shock-generator",
@@ -635,6 +861,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "Shock Generator",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -644,6 +871,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "Short Length of Copper Wire",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -653,6 +881,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "Short Steel Pipe",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -662,6 +891,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "Spraycan",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -671,6 +901,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "Steel Pipe Cap",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -680,6 +911,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "Superconductor Ring",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -689,6 +921,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "Tesla Generator Assembly",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -698,6 +931,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "Tesla Rifle",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -707,6 +941,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "Titanium Plate",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -716,6 +951,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "Transformer",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -725,6 +961,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "Transistor",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   },
@@ -734,6 +971,7 @@
     "added": "2026-12-06",
     "lastUpdated": "2026-12-06",
     "name": "Viper 12mm Automatic Pistol",
+    "kind": "item",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
   }

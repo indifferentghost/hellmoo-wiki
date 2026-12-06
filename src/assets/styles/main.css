@@ -1,5 +1,6 @@
 @import 'open-props/open-props.min.css';
 @import 'open-props/normalize.min.css';
+@import './utilities.generated.css';
 
 /* Gruvbox-dark-ish theme using Open Props colors */
 :root {
@@ -49,8 +50,6 @@ a:hover {
 }
 
 code, pre { font-family: var(--font-mono); }
-
-@import './utilities.generated.css';
 
 /* Terminal components */
 .skip-link { position: absolute; left: -9999px; }

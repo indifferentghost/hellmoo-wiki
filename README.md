@@ -19,6 +19,8 @@ Other forks may be documented here as the wiki grows.
 - **[Eleventy (11ty)](https://www.11ty.dev/)** — static site generator (TypeScript config)
 - **[Vite](https://vite.dev/)** — asset bundling/dev server (managed by the Eleventy Vite plugin; Rolldown-powered in current Vite)
 - **[HTMX](https://htmx.org/)** — progressive interactivity for static pages/fragments
+- **[Open Props](https://open-props.style/)** — CSS design tokens
+- **Tachyons-style utilities** — small functional utility classes mapped to Open Props tokens (`src/assets/styles/main.css`)
 - **[TypeScript](https://www.typescriptlang.org/)** — strict TS for config, data, and client scripts
 - **[Biome](https://biomejs.dev/)** — linting/formatting (strict, Airbnb-aligned)
 - **[Nub](https://github.com/nubjs/nub)** — package manager/runtime

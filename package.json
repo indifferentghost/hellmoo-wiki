@@ -33,6 +33,7 @@
     "vite": "^8.4.1"
   },
   "dependencies": {
-    "htmx.org": "^2.0.11"
+    "htmx.org": "^2.0.11",
+    "open-props": "^1.7.23"
   }
 }

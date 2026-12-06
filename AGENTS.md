@@ -76,6 +76,7 @@ Current:
 - 11ty owns content generation; Vite (via `@11ty/eleventy-plugin-vite`) owns asset bundling/HMR. Vite manages its own bundler (Rolldown in current Vite).
 - GitHub Pages project base path defaults to `/hellmoo/` (`BASE_PATH` env overrides). Use Eleventy `url` filter for page links; keep Vite-handled asset paths plain (`/assets/...`) so Vite rewrites them with the base.
 - HTMX is loaded from `src/assets/scripts/main.ts` for progressive enhancement. Prefer static HTML/fragments (build-time generated) over client-only behavior.
+- Styling uses Open Props tokens plus a small Tachyons-style utility layer in `src/assets/styles/main.css` (imported/bundled by Vite).
 - Content model: shard-backed Items/Recipes/Schematics. Schematics/items are stored as GitHub flatfiles in `src/_data/*.json` with `version`, `added`, `lastUpdated`, extracted fields, `tags` (e.g. `unverified`), `sourceId` (resource ref), and `verbatim` source text. Schematic component/makes refs link to item object pages; missing refs should become stubs.
 
 When adding new tech, framework, tooling, or project structure, update `README.md` with the relevant tech/structure/commands (and update this file when agent workflow or conventions change).

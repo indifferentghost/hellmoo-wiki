@@ -1,0 +1,72 @@
+---
+layout: layouts/base.njk
+pagination:
+  data: items
+  size: 1
+  alias: item
+  addAllPagesToCollections: true
+permalink: "/items/{{ item.id }}/"
+eleventyComputed:
+  title: "{{ item.name }}"
+  description: "{{ item.description }}"
+---
+<article class="item">
+  <p class="eyebrow"><a href="{{ '/items/' | url }}">Items</a></p>
+  <h1>{{ item.name }}</h1>
+  <p class="lede">{{ item.description }}</p>
+
+  <dl class="meta-grid">
+    <div>
+      <dt>Version</dt>
+      <dd>v{{ item.version }}</dd>
+    </div>
+    <div>
+      <dt>Added</dt>
+      <dd><time datetime="{{ item.added }}">{{ item.added }}</time></dd>
+    </div>
+    <div>
+      <dt>Last updated</dt>
+      <dd><time datetime="{{ item.lastUpdated }}">{{ item.lastUpdated }}</time></dd>
+    </div>
+  </dl>
+
+  <section>
+    <h2>Produced by schematics</h2>
+    <ul class="record-list">
+      {% for schematic in schematics %}
+        {% if schematic.makes and schematic.makes.slug == item.id %}
+      <li class="record-list-item">
+        <a class="record-link" href="{{ ('/schematics/' + schematic.id + '/') | url }}">{{ schematic.name }}</a>
+        <p class="muted">Produces {{ schematic.makes.name }}</p>
+      </li>
+        {% endif %}
+      {% endfor %}
+    </ul>
+  </section>
+
+  <section>
+    <h2>Used in schematics</h2>
+    <ul class="record-list">
+      {% for schematic in schematics %}
+        {% for component in schematic.components %}
+          {% if component.slug == item.id %}
+      <li class="record-list-item">
+        <a class="record-link" href="{{ ('/schematics/' + schematic.id + '/') | url }}">{{ schematic.name }}</a>
+        <p class="muted">Requires {% if component.unit %}{{ component.quantity }}{{ component.unit }} of {{ component.name }}{% else %}{{ component.quantity }} × {{ component.name }}{% endif %}</p>
+      </li>
+          {% endif %}
+        {% endfor %}
+      {% endfor %}
+    </ul>
+  </section>
+
+  {% if item.verbatim %}
+  <section>
+    <h2>Verbatim</h2>
+    <details>
+      <summary>Show original text</summary>
+      <pre class="verbatim">{{ item.verbatim }}</pre>
+    </details>
+  </section>
+  {% endif %}
+</article>

@@ -4,5 +4,21 @@ title: Items
 description: Item and object reference pages.
 ---
 <h1>Items</h1>
-<p>Item/object reference pages will appear here. Each item will link to the recipes and schematics that use it.</p>
-<p class="muted">Shard-backed data integration is planned next.</p>
+<p>Item and object reference pages. Items link back to the recipes and schematics that use them.</p>
+
+{% if items.length %}
+<ul class="record-list">
+  {% for item in items %}
+  <li class="record-list-item">
+    <a class="record-link" href="{{ ('/items/' + item.id + '/') | url }}">{{ item.name }}</a>
+    <p class="muted">{{ item.description }}</p>
+    <p class="record-meta">
+      <span>v{{ item.version }}</span>
+      <span>Updated {{ item.lastUpdated }}</span>
+    </p>
+  </li>
+  {% endfor %}
+</ul>
+{% else %}
+<p class="muted">No items have been added yet.</p>
+{% endif %}

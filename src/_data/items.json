@@ -1,0 +1,245 @@
+[
+  {
+    "id": "12mm-pistol",
+    "version": 1,
+    "added": "2026-12-06",
+    "lastUpdated": "2026-12-06",
+    "name": "12mm pistol",
+    "description": "A 12mm pistol. Referenced by schematics; full shard data pending.",
+    "verbatim": ""
+  },
+  {
+    "id": "ak-7-rifle",
+    "version": 1,
+    "added": "2026-12-06",
+    "lastUpdated": "2026-12-06",
+    "name": "AK-7 rifle",
+    "description": "Referenced by schematics; full shard data pending.",
+    "verbatim": ""
+  },
+  {
+    "id": "ar-17-rifle",
+    "version": 1,
+    "added": "2026-12-06",
+    "lastUpdated": "2026-12-06",
+    "name": "AR-17 rifle",
+    "description": "Referenced by schematics; full shard data pending.",
+    "verbatim": ""
+  },
+  {
+    "id": "assegai",
+    "version": 1,
+    "added": "2026-12-06",
+    "lastUpdated": "2026-12-06",
+    "name": "assegai",
+    "description": "Referenced by schematics; full shard data pending.",
+    "verbatim": ""
+  },
+  {
+    "id": "blacklash",
+    "version": 1,
+    "added": "2026-12-06",
+    "lastUpdated": "2026-12-06",
+    "name": "blacklash",
+    "description": "Referenced by schematics; full shard data pending.",
+    "verbatim": ""
+  },
+  {
+    "id": "boss-springsteel",
+    "version": 1,
+    "added": "2026-12-06",
+    "lastUpdated": "2026-12-06",
+    "name": "boss springsteel",
+    "description": "Referenced by schematics; full shard data pending.",
+    "verbatim": ""
+  },
+  {
+    "id": "broken-battery-pack",
+    "version": 1,
+    "added": "2026-12-06",
+    "lastUpdated": "2026-12-06",
+    "name": "broken battery pack",
+    "description": "Referenced by schematics; full shard data pending.",
+    "verbatim": ""
+  },
+  {
+    "id": "bruce-springsteel",
+    "version": 1,
+    "added": "2026-12-06",
+    "lastUpdated": "2026-12-06",
+    "name": "bruce springsteel",
+    "description": "Referenced by schematics; full shard data pending.",
+    "verbatim": ""
+  },
+  {
+    "id": "butane-canister",
+    "version": 1,
+    "added": "2026-12-06",
+    "lastUpdated": "2026-12-06",
+    "name": "butane canisters",
+    "description": "Referenced by schematics; full shard data pending.",
+    "verbatim": ""
+  },
+  {
+    "id": "combustor-hammer",
+    "version": 1,
+    "added": "2026-12-06",
+    "lastUpdated": "2026-12-06",
+    "name": "combustor hammer",
+    "description": "Referenced by schematics; full shard data pending.",
+    "verbatim": ""
+  },
+  {
+    "id": "electromagnetic-dissipation-assembly",
+    "version": 1,
+    "added": "2026-12-06",
+    "lastUpdated": "2026-12-06",
+    "name": "electromagnetic dissipation assemblies",
+    "description": "Referenced by schematics; full shard data pending.",
+    "verbatim": ""
+  },
+  {
+    "id": "firearm-sight-assembly",
+    "version": 1,
+    "added": "2026-12-06",
+    "lastUpdated": "2026-12-06",
+    "name": "Firearm sight assembly",
+    "description": "A firearm sight assembly. Referenced by schematics; full shard data pending.",
+    "verbatim": ""
+  },
+  {
+    "id": "flash-whip",
+    "version": 1,
+    "added": "2026-12-06",
+    "lastUpdated": "2026-12-06",
+    "name": "flash whip",
+    "description": "Referenced by schematics; full shard data pending.",
+    "verbatim": ""
+  },
+  {
+    "id": "gasoline",
+    "version": 1,
+    "added": "2026-12-06",
+    "lastUpdated": "2026-12-06",
+    "name": "gasoline",
+    "description": "Referenced by schematics; full shard data pending.",
+    "verbatim": ""
+  },
+  {
+    "id": "grindwheel",
+    "version": 1,
+    "added": "2026-12-06",
+    "lastUpdated": "2026-12-06",
+    "name": "grindwheel",
+    "description": "Referenced by schematics; full shard data pending.",
+    "verbatim": ""
+  },
+  {
+    "id": "large-scythe",
+    "version": 1,
+    "added": "2026-12-06",
+    "lastUpdated": "2026-12-06",
+    "name": "large scythe",
+    "description": "Referenced by schematics; full shard data pending.",
+    "verbatim": ""
+  },
+  {
+    "id": "length-of-springsteel",
+    "version": 1,
+    "added": "2026-12-06",
+    "lastUpdated": "2026-12-06",
+    "name": "length of springsteel",
+    "description": "Referenced by schematics; full shard data pending.",
+    "verbatim": ""
+  },
+  {
+    "id": "pair-of-edison-gauntlets",
+    "version": 1,
+    "added": "2026-12-06",
+    "lastUpdated": "2026-12-06",
+    "name": "pair of edison gauntlets",
+    "description": "Referenced by schematics; full shard data pending.",
+    "verbatim": ""
+  },
+  {
+    "id": "pair-of-tesla-gauntlets",
+    "version": 1,
+    "added": "2026-12-06",
+    "lastUpdated": "2026-12-06",
+    "name": "pair of tesla gauntlets",
+    "description": "Referenced by schematics; full shard data pending.",
+    "verbatim": ""
+  },
+  {
+    "id": "piston-hammer",
+    "version": 1,
+    "added": "2026-12-06",
+    "lastUpdated": "2026-12-06",
+    "name": "piston hammer",
+    "description": "Referenced by schematics; full shard data pending.",
+    "verbatim": ""
+  },
+  {
+    "id": "powergloves",
+    "version": 1,
+    "added": "2026-12-06",
+    "lastUpdated": "2026-12-06",
+    "name": "powergloves",
+    "description": "Referenced by schematics; full shard data pending.",
+    "verbatim": ""
+  },
+  {
+    "id": "rusty-scythe",
+    "version": 1,
+    "added": "2026-12-06",
+    "lastUpdated": "2026-12-06",
+    "name": "rusty scythe",
+    "description": "Referenced by schematics; full shard data pending.",
+    "verbatim": ""
+  },
+  {
+    "id": "shock-generator",
+    "version": 1,
+    "added": "2026-12-06",
+    "lastUpdated": "2026-12-06",
+    "name": "shock generator",
+    "description": "Referenced by schematics; full shard data pending.",
+    "verbatim": ""
+  },
+  {
+    "id": "short-steel-pipe",
+    "version": 1,
+    "added": "2026-12-06",
+    "lastUpdated": "2026-12-06",
+    "name": "short steel pipe",
+    "description": "Referenced by schematics; full shard data pending.",
+    "verbatim": ""
+  },
+  {
+    "id": "tesla-generator-assembly",
+    "version": 1,
+    "added": "2026-12-06",
+    "lastUpdated": "2026-12-06",
+    "name": "tesla generator assembly",
+    "description": "Referenced by schematics; full shard data pending.",
+    "verbatim": ""
+  },
+  {
+    "id": "titanium-plate",
+    "version": 1,
+    "added": "2026-12-06",
+    "lastUpdated": "2026-12-06",
+    "name": "titanium plates",
+    "description": "Referenced by schematics; full shard data pending.",
+    "verbatim": ""
+  },
+  {
+    "id": "viper-12mm-automatic-pistol",
+    "version": 1,
+    "added": "2026-12-06",
+    "lastUpdated": "2026-12-06",
+    "name": "Viper 12mm automatic pistol",
+    "description": "A 12mm automatic pistol. Referenced by schematics; full shard data pending.",
+    "verbatim": ""
+  }
+]

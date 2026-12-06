@@ -57,14 +57,18 @@ For GitHub Pages project-site builds, the base path defaults to `/hellmoo/`. Ove
 
 ```text
 src/
-  _data/           # Global typed data (site metadata, future shard loaders)
+  _data/           # Typed site data + flatfile content records
+    site.ts        # Site metadata/forks
+    schematics.json# Schematic records (versioned, tagged, sourced, verbatim + extracted)
+    items.json     # Item/object records
+    resources.json # Source/resource entries
   _includes/       # Layouts and shared components
   assets/
     scripts/       # Client TS (HTMX entry)
     styles/        # CSS
-  items/           # Item/object reference pages
-  recipes/         # Recipe reference pages
-  schematics/      # Schematic reference pages
+  items/           # Item list + generated item pages
+  recipes/         # Recipe reference pages (planned)
+  schematics/      # Schematic list + generated schematic pages
   fragments/       # Static HTML fragments for HTMX swaps (planned)
   index.njk        # Home page
 eleventy.config.ts # Eleventy + Vite plugin config

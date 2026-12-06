@@ -1,0 +1,95 @@
+---
+layout: layouts/base.njk
+pagination:
+  data: schematics
+  size: 1
+  alias: schematic
+  addAllPagesToCollections: true
+permalink: "/schematics/{{ schematic.id }}/"
+eleventyComputed:
+  title: "{{ schematic.name }}"
+  description: "{{ schematic.description }}"
+---
+<article class="schematic">
+  <p class="eyebrow"><a href="{{ '/schematics/' | url }}">Schematics</a></p>
+  <h1>{{ schematic.name }}</h1>
+  <p class="lede">{{ schematic.description }}</p>
+
+  {% if schematic.tags and schematic.tags.length %}
+  <ul class="tag-list" aria-label="Tags">
+    {% for tag in schematic.tags %}
+    <li class="tag tag-{{ tag | slugify }}">{{ tag }}</li>
+    {% endfor %}
+  </ul>
+  {% endif %}
+
+  <dl class="meta-grid">
+    <div>
+      <dt>Version</dt>
+      <dd>v{{ schematic.version }}</dd>
+    </div>
+    <div>
+      <dt>Added</dt>
+      <dd><time datetime="{{ schematic.added }}">{{ schematic.added }}</time></dd>
+    </div>
+    <div>
+      <dt>Last updated</dt>
+      <dd><time datetime="{{ schematic.lastUpdated }}">{{ schematic.lastUpdated }}</time></dd>
+    </div>
+    {% if schematic.skill %}
+    <div>
+      <dt>Skill</dt>
+      <dd>{{ schematic.skill }}</dd>
+    </div>
+    {% endif %}
+    {% if schematic.workstation %}
+    <div>
+      <dt>Workstation</dt>
+      <dd>{{ schematic.workstation }}</dd>
+    </div>
+    {% endif %}
+  </dl>
+
+  {% if schematic.makes %}
+  <section>
+    <h2>Makes</h2>
+    <p>
+      <a href="{{ ('/items/' + schematic.makes.slug + '/') | url }}">{{ schematic.makes.name }}</a>
+    </p>
+  </section>
+  {% endif %}
+
+  {% if schematic.sourceId %}
+  <section>
+    <h2>Source</h2>
+    {% for resource in resources %}
+      {% if resource.id == schematic.sourceId %}
+    <p>
+      <a href="{{ resource.url }}">{{ resource.name }}</a>
+      {% if resource.description %}<span class="muted"> — {{ resource.description }}</span>{% endif %}
+    </p>
+      {% endif %}
+    {% endfor %}
+  </section>
+  {% endif %}
+
+  <section>
+    <h2>Components</h2>
+    <ul class="component-list">
+      {% for component in schematic.components %}
+      <li>
+        <span class="component-qty">{% if component.unit %}{{ component.quantity }}{{ component.unit }} of{% else %}{{ component.quantity }} ×{% endif %}</span>
+        <a href="{{ ('/items/' + component.slug + '/') | url }}">{{ component.name }}</a>
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+
+  <section>
+    <h2>Verbatim</h2>
+    <details>
+      <summary>Show original schematic text</summary>
+      <pre class="verbatim">{{ schematic.verbatim }}</pre>
+    </details>
+  </section>
+</article>

@@ -48,12 +48,16 @@ Current:
 ├── .github/workflows/pages.yml  # GitHub Pages build/deploy workflow
 ├── src/
 │   ├── _data/                   # Global typed Eleventy data (site metadata)
+│   │   ├── site.ts              # Site metadata/forks
+│   │   ├── schematics.json      # Schematic flatfile (source records)
+│   │   ├── items.json           # Item/object flatfile (source records)
+│   │   └── resources.json       # Source/resource entries (e.g. MaiMai's Black Book)
 │   ├── _includes/layouts/       # Base Nunjucks layouts
 │   ├── assets/scripts/main.ts   # Client entry (HTMX import)
 │   ├── assets/styles/main.css   # Site styles
-│   ├── items/                   # Item/object pages
-│   ├── recipes/                 # Recipe pages
-│   ├── schematics/              # Schematic pages
+│   ├── items/                   # Item list + generated item pages
+│   ├── recipes/                 # Recipe pages (planned)
+│   ├── schematics/              # Schematic list + generated schematic pages
 │   ├── fragments/               # Static HTMX fragment outputs (planned)
 │   └── index.njk                # Home page
 ├── AGENTS.md                    # Agent guidance (keep updated)
@@ -72,6 +76,6 @@ Current:
 - 11ty owns content generation; Vite (via `@11ty/eleventy-plugin-vite`) owns asset bundling/HMR. Vite manages its own bundler (Rolldown in current Vite).
 - GitHub Pages project base path defaults to `/hellmoo/` (`BASE_PATH` env overrides). Use Eleventy `url` filter for page links; keep Vite-handled asset paths plain (`/assets/...`) so Vite rewrites them with the base.
 - HTMX is loaded from `src/assets/scripts/main.ts` for progressive enhancement. Prefer static HTML/fragments (build-time generated) over client-only behavior.
-- Future content model: shard-backed Items/Recipes/Schematics where recipe/schematic component refs link to object pages and missing refs become stubs.
+- Content model: shard-backed Items/Recipes/Schematics. Schematics/items are stored as GitHub flatfiles in `src/_data/*.json` with `version`, `added`, `lastUpdated`, extracted fields, `tags` (e.g. `unverified`), `sourceId` (resource ref), and `verbatim` source text. Schematic component/makes refs link to item object pages; missing refs should become stubs.
 
 When adding new tech, framework, tooling, or project structure, update `README.md` with the relevant tech/structure/commands (and update this file when agent workflow or conventions change).

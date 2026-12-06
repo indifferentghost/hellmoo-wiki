@@ -4,5 +4,25 @@ title: Schematics
 description: Schematic reference pages.
 ---
 <h1>Schematics</h1>
-<p>Schematic reference pages will appear here. Each schematic will list linked component items.</p>
-<p class="muted">Shard-backed data integration is planned next.</p>
+<p>Schematics are shard-backed reference records. Each component links to its object page.</p>
+
+{% if schematics.length %}
+<ul class="record-list">
+  {% for schematic in schematics %}
+  <li class="record-list-item">
+    <a class="record-link" href="{{ ('/schematics/' + schematic.id + '/') | url }}">{{ schematic.name }}</a>
+    <p class="muted">{{ schematic.description }}</p>
+    <p class="record-meta">
+      <span>v{{ schematic.version }}</span>
+      <span>Updated {{ schematic.lastUpdated }}</span>
+      <span>{{ schematic.components.length }} component{% if schematic.components.length != 1 %}s{% endif %}</span>
+      {% if schematic.tags and schematic.tags.length %}
+      <span>Tags: {{ schematic.tags | join(", ") }}</span>
+      {% endif %}
+    </p>
+  </li>
+  {% endfor %}
+</ul>
+{% else %}
+<p class="muted">No schematics have been added yet.</p>
+{% endif %}

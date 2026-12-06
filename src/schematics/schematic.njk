@@ -12,7 +12,37 @@ eleventyComputed:
 ---
 <article>
   <p class="eyebrow mt0"><a href="{{ '/schematics/' | url }}">Schematics</a></p>
-  <h1 class="f1 mt2 mb0">{{ schematic.name }}</h1>
+  <h1 class="mt2 mb0 schematic-title">
+    <span class="schematic-hash mr2" aria-hidden="true">#</span>
+    <span>
+      {% if schematic.titlePrefix %}<span class="db f4 muted fw4 schematic-prefix">{{ schematic.titlePrefix }}</span>{% endif %}
+      <span class="db f1 schematic-subject">{{ schematic.titleSubject or schematic.name }}</span>
+    </span>
+  </h1>
+  <style>
+    .schematic-title {
+      display: flex;
+      align-items: flex-start;
+      gap: var(--size-2);
+    }
+
+    .schematic-title::before {
+      content: none;
+    }
+
+    .schematic-hash {
+      color: var(--term-green);
+      font-size: clamp(2.6rem, 6vw, 3.5rem);
+      line-height: 0.95;
+      font-weight: var(--font-weight-7);
+      flex: 0 0 auto;
+      margin-top: 0.05em;
+    }
+
+    .schematic-prefix {
+      margin-bottom: 0.15rem;
+    }
+  </style>
   <p class="lede measure-wide f3 muted mt3">{{ schematic.description }}</p>
 
   {% if schematic.tags and schematic.tags.length %}

@@ -10,7 +10,7 @@ description: Schematic reference pages.
 <ul class="record-list">
   {% for schematic in schematics %}
   <li class="record-list-item pv3 bb">
-    <a class="record-link" href="{{ ('/schematics/' + schematic.id + '/') | url }}">{{ schematic.name }}</a>
+    <a class="record-link" href="{{ ('/schematics/' + schematic.id + '/') | url }}">{% if schematic.titlePrefix %}<span class="muted fw4">{{ schematic.titlePrefix }}</span>{% endif %}{{ schematic.titleSubject or schematic.name }}</a>
     <p class="muted mt2 mb0">{{ schematic.description }}</p>
     <p class="record-meta">
       <span>v{{ schematic.version }}</span>

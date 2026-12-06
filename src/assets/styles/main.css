@@ -72,6 +72,8 @@ code, pre { font-family: var(--font-mono); }
 .mt4 { margin-top: var(--size-4); }
 .mb0 { margin-bottom: 0; }
 
+.mr2 { margin-right: var(--size-2); }
+
 .serif { font-family: var(--font-mono); }
 .sans { font-family: var(--font-mono); }
 .mono { font-family: var(--font-mono); }
@@ -82,6 +84,7 @@ code, pre { font-family: var(--font-mono); }
 .f5 { font-size: var(--font-size-1); }
 .f6 { font-size: var(--font-size-0); }
 .lh-copy { line-height: 1.7; }
+.fw4 { font-weight: var(--font-weight-4); }
 .fw6 { font-weight: var(--font-weight-6); }
 .fw7 { font-weight: var(--font-weight-7); }
 .measure { max-width: 60ch; }
@@ -98,6 +101,7 @@ code, pre { font-family: var(--font-mono); }
 
 .link-plain { color: inherit; text-decoration: none; }
 .list { list-style: none; margin: 0; padding: 0; }
+.db { display: block; }
 
 /* Terminal components */
 .skip-link { position: absolute; left: -9999px; }

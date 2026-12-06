@@ -26,7 +26,9 @@
     "workstation": "Gunsmith's Workbench",
     "tags": ["unverified"],
     "sourceId": "maimais-black-book",
-    "verbatim": "'protocol for a Viper 12mm pistol'.\nA set of blueprints describing how to modify a Hammerhead 12mm in to a Viper 12mm.\nIt tells you how to make a Viper 12mm automatic pistol with the following components:\n    1 - 12mm pistol\n    1 - firearm sight assembly\nMaking this would take good familiarity with craft.\nYou realize you'd have to make this on a gunsmith's workbench."
+    "verbatim": "'protocol for a Viper 12mm pistol'.\nA set of blueprints describing how to modify a Hammerhead 12mm in to a Viper 12mm.\nIt tells you how to make a Viper 12mm automatic pistol with the following components:\n    1 - 12mm pistol\n    1 - firearm sight assembly\nMaking this would take good familiarity with craft.\nYou realize you'd have to make this on a gunsmith's workbench.",
+    "titlePrefix": "Protocol for a ",
+    "titleSubject": "Viper 12mm Pistol"
   },
   {
     "id": "schematic-boss-springsteel",
@@ -60,7 +62,9 @@
     "workstation": "Blacksmith's Forge",
     "tags": ["unverified"],
     "sourceId": "maimais-black-book",
-    "verbatim": "'protocol for a boss springsteel'.\nA sheet of paper with a bruce springsteel retempering process described on it.\nIt tells you how to make a boss springsteel with the following components:\n    1 - bruce springsteel\n    1 - length of springsteel\n    1 - grindwheel\nMaking this would take serious expertise in craft.\nYou realize you'd have to make this on a blacksmith's forge."
+    "verbatim": "'protocol for a boss springsteel'.\nA sheet of paper with a bruce springsteel retempering process described on it.\nIt tells you how to make a boss springsteel with the following components:\n    1 - bruce springsteel\n    1 - length of springsteel\n    1 - grindwheel\nMaking this would take serious expertise in craft.\nYou realize you'd have to make this on a blacksmith's forge.",
+    "titlePrefix": "Protocol for a ",
+    "titleSubject": "Boss Springsteel"
   },
   {
     "id": "schematic-combustor-hammer",
@@ -95,7 +99,9 @@
     "workstation": "Electronics Workbench",
     "tags": ["unverified"],
     "sourceId": "maimais-black-book",
-    "verbatim": "'protocol for a combustor hammer'.\nA detailed schematic describing how to modify a piston hammer to use fuel.\nIt tells you how to make a combustor hammer with the following components:\n    1 - piston hammer\n    2 - butane canisters\n  5u of gasoline\nMaking this would take serious expertise in craft and good familiarity with science.\nYou realize you'd have to make this on an electronics workbench."
+    "verbatim": "'protocol for a combustor hammer'.\nA detailed schematic describing how to modify a piston hammer to use fuel.\nIt tells you how to make a combustor hammer with the following components:\n    1 - piston hammer\n    2 - butane canisters\n  5u of gasoline\nMaking this would take serious expertise in craft and good familiarity with science.\nYou realize you'd have to make this on an electronics workbench.",
+    "titlePrefix": "Protocol for a ",
+    "titleSubject": "Combustor Hammer"
   },
   {
     "id": "schematic-ar-17-rifle",
@@ -129,7 +135,9 @@
     "workstation": "Gunsmith's Workbench",
     "tags": ["unverified"],
     "sourceId": "maimais-black-book",
-    "verbatim": "'protocol for an AR-17 rifle'.\nA sheet of blueprints describing how to modify an AK-7 rifle.\nIt tells you how to make an AR-17 rifle with the following components:\n    1 - AK-7 rifle\n    1 - short steel pipe\n    1 - firearm sight assembly\nMaking this would take good familiarity with craft.\nYou realize you'd have to make this on a gunsmith's workbench."
+    "verbatim": "'protocol for an AR-17 rifle'.\nA sheet of blueprints describing how to modify an AK-7 rifle.\nIt tells you how to make an AR-17 rifle with the following components:\n    1 - AK-7 rifle\n    1 - short steel pipe\n    1 - firearm sight assembly\nMaking this would take good familiarity with craft.\nYou realize you'd have to make this on a gunsmith's workbench.",
+    "titlePrefix": "Protocol for an ",
+    "titleSubject": "AR-17 Rifle"
   },
   {
     "id": "schematic-large-scythe",
@@ -163,7 +171,9 @@
     "workstation": "Carpentry Workbench",
     "tags": ["unverified"],
     "sourceId": "maimais-black-book",
-    "verbatim": "'protocol for a large scythe'.\nA crumpled piece of paper that shows how to make a combat-worthy scythe.\nIt tells you how to make a large scythe with the following components:\n    1 - assegai\n    1 - rusty scythe\n    1 - grindwheel\nMaking this would take good familiarity with craft.\nYou realize you'd have to make this on a carpentry workbench."
+    "verbatim": "'protocol for a large scythe'.\nA crumpled piece of paper that shows how to make a combat-worthy scythe.\nIt tells you how to make a large scythe with the following components:\n    1 - assegai\n    1 - rusty scythe\n    1 - grindwheel\nMaking this would take good familiarity with craft.\nYou realize you'd have to make this on a carpentry workbench.",
+    "titlePrefix": "Protocol for a ",
+    "titleSubject": "Large Scythe"
   },
   {
     "id": "schematic-edison-gauntlets",
@@ -192,7 +202,9 @@
     "workstation": "Particle Accelerator Bench",
     "tags": ["unverified"],
     "sourceId": "maimais-black-book",
-    "verbatim": "'protocol for a pair of edison gauntlets'.\nA sheet of schematics in red ink, showing how to mold additional titanium to a pair of tesla gauntlets.\nIt tells you how to make a pair of edison gauntlets with the following components:\n    1 - pair of tesla gauntlets\n    2 - titanium plates\nMaking this would take expertise in craft.\nYou realize you'd have to make this on a particle accelerator bench."
+    "verbatim": "'protocol for a pair of edison gauntlets'.\nA sheet of schematics in red ink, showing how to mold additional titanium to a pair of tesla gauntlets.\nIt tells you how to make a pair of edison gauntlets with the following components:\n    1 - pair of tesla gauntlets\n    2 - titanium plates\nMaking this would take expertise in craft.\nYou realize you'd have to make this on a particle accelerator bench.",
+    "titlePrefix": "Protocol for a ",
+    "titleSubject": "Pair of Edison Gauntlets"
   },
   {
     "id": "schematic-flash-whip",
@@ -226,7 +238,9 @@
     "workstation": "Electronics Workbench",
     "tags": ["unverified"],
     "sourceId": "maimais-black-book",
-    "verbatim": "'protocol for a flash whip'.\nA complicated schematic with details on how to improve the generator inside of a blacklash.\nIt tells you how to make a flash whip with the following components:\n    1 - blacklash\n    1 - shock generator\n    1 - broken battery pack\nMaking this would take good familiarity with craft.\nYou realize you'd have to make this on an electronics workbench."
+    "verbatim": "'protocol for a flash whip'.\nA complicated schematic with details on how to improve the generator inside of a blacklash.\nIt tells you how to make a flash whip with the following components:\n    1 - blacklash\n    1 - shock generator\n    1 - broken battery pack\nMaking this would take good familiarity with craft.\nYou realize you'd have to make this on an electronics workbench.",
+    "titlePrefix": "Protocol for a ",
+    "titleSubject": "Flash Whip"
   },
   {
     "id": "schematic-tesla-gauntlets",
@@ -265,7 +279,9 @@
     "workstation": "Particle Accelerator Bench",
     "tags": ["unverified"],
     "sourceId": "maimais-black-book",
-    "verbatim": "'schematic for tesla gauntlets'.\nA schematic detailing how to make a pair of electrified gauntlets.\nIt tells you how to make a pair of tesla gauntlets with the following components:\n    2 - electromagnetic dissipation assemblies\n    8 - titanium plates\n    2 - powergloves\n    1 - tesla generator assembly\nMaking this would take expertise in craft and expertise in science.\nYou realize you'd have to make this on a particle accelerator bench."
+    "verbatim": "'schematic for tesla gauntlets'.\nA schematic detailing how to make a pair of electrified gauntlets.\nIt tells you how to make a pair of tesla gauntlets with the following components:\n    2 - electromagnetic dissipation assemblies\n    8 - titanium plates\n    2 - powergloves\n    1 - tesla generator assembly\nMaking this would take expertise in craft and expertise in science.\nYou realize you'd have to make this on a particle accelerator bench.",
+    "titlePrefix": "Schematic for ",
+    "titleSubject": "Tesla Gauntlets"
   },
   {
     "id": "schematic-desolator",
@@ -324,7 +340,9 @@
     "workstation": "Particle Accelerator Bench",
     "tags": ["unverified"],
     "sourceId": "maimais-black-book",
-    "verbatim": "'schematics for a desolator'.\nAn intricate set of blueprints for the desolator weaponized emission cannon.\nIt tells you how to make a desolator with the following components:\n    4 - energy arrays\n    3 - gold wires\n    2 - bricks of quick-mold plastic\n    2 - keypad circuits\n    1 - laser focusing array\n    1 - desolator body\n    1 - advanced firing mechanism\n    1 - broken LCD\nMaking this would take massive expertise in craft and a complete mastery of science.\nYou realize you'd have to make this on a particle accelerator bench."
+    "verbatim": "'schematics for a desolator'.\nAn intricate set of blueprints for the desolator weaponized emission cannon.\nIt tells you how to make a desolator with the following components:\n    4 - energy arrays\n    3 - gold wires\n    2 - bricks of quick-mold plastic\n    2 - keypad circuits\n    1 - laser focusing array\n    1 - desolator body\n    1 - advanced firing mechanism\n    1 - broken LCD\nMaking this would take massive expertise in craft and a complete mastery of science.\nYou realize you'd have to make this on a particle accelerator bench.",
+    "titlePrefix": "Schematics for a ",
+    "titleSubject": "Desolator"
   },
   {
     "id": "schematic-plasma-rifle",
@@ -373,7 +391,9 @@
     "workstation": "Particle Accelerator Bench",
     "tags": ["unverified"],
     "sourceId": "maimais-black-book",
-    "verbatim": "'schematics for a plasma rifle'.\nNear-incomprehensible metal-imprinted schematics that document the creation of a phased plasma weapon.\nIt tells you how to make a plasma rifle with the following components:\n    1 - fire control circuitry\n    1 - firing activation system\n    1 - heat dissipation assembly\n    1 - heat-resistant metal\n    1 - magnetic containment system\n    1 - plasma pre-charge system\nMaking this would take serious expertise in craft, good familiarity with rifles, and serious expertise in science.\nYou realize you'd have to make this on a particle accelerator bench."
+    "verbatim": "'schematics for a plasma rifle'.\nNear-incomprehensible metal-imprinted schematics that document the creation of a phased plasma weapon.\nIt tells you how to make a plasma rifle with the following components:\n    1 - fire control circuitry\n    1 - firing activation system\n    1 - heat dissipation assembly\n    1 - heat-resistant metal\n    1 - magnetic containment system\n    1 - plasma pre-charge system\nMaking this would take serious expertise in craft, good familiarity with rifles, and serious expertise in science.\nYou realize you'd have to make this on a particle accelerator bench.",
+    "titlePrefix": "Schematics for a ",
+    "titleSubject": "Plasma Rifle"
   },
   {
     "id": "schematic-tesla-rifle",
@@ -492,7 +512,9 @@
     "workstation": "Particle Accelerator Bench",
     "tags": ["unverified"],
     "sourceId": "maimais-black-book",
-    "verbatim": "'schematics for a tesla rifle'.\nA sheet of blueprints for an advanced electricity-discharging mechanism.\nIt tells you how to make a tesla rifle with the following components:\n   10 - capacitors\n   10 - transistors\n   10 - relays\n   10 - diodes\n   10 - quartz crystals\n    4 - glass tubes\n    4 - o-rings\n    4 - gold wires\n    4 - short lengths of copper wire\n    3 - electromagnetic dissipation assemblies\n    3 - tesla generator assemblies\n    2 - short steel pipes\n    1 - grindwheel\n    1 - ceramic plate\n    1 - brick of quick-mold plastic\n    1 - long steel pipe\n    1 - superconductor ring\n    1 - class III laser\n    1 - firearm trigger assembly\n    1 - force shock absorption assembly\nMaking this would take serious expertise in craft, serious expertise in science, and a little knowledge of rifles.\nYou realize you'd have to make this on a particle accelerator bench."
+    "verbatim": "'schematics for a tesla rifle'.\nA sheet of blueprints for an advanced electricity-discharging mechanism.\nIt tells you how to make a tesla rifle with the following components:\n   10 - capacitors\n   10 - transistors\n   10 - relays\n   10 - diodes\n   10 - quartz crystals\n    4 - glass tubes\n    4 - o-rings\n    4 - gold wires\n    4 - short lengths of copper wire\n    3 - electromagnetic dissipation assemblies\n    3 - tesla generator assemblies\n    2 - short steel pipes\n    1 - grindwheel\n    1 - ceramic plate\n    1 - brick of quick-mold plastic\n    1 - long steel pipe\n    1 - superconductor ring\n    1 - class III laser\n    1 - firearm trigger assembly\n    1 - force shock absorption assembly\nMaking this would take serious expertise in craft, serious expertise in science, and a little knowledge of rifles.\nYou realize you'd have to make this on a particle accelerator bench.",
+    "titlePrefix": "Schematics for a ",
+    "titleSubject": "Tesla Rifle"
   },
   {
     "id": "schematic-portal-box",
@@ -606,7 +628,9 @@
     "workstation": "Particle Accelerator Bench",
     "tags": ["unverified"],
     "sourceId": "maimais-black-book",
-    "verbatim": "'schematic for a portal box'.\nThis series of papers explains, through no shortage of technical diagrams and jargon, how to fit a metal box with electronic hardware for generating portals within it.\nIt tells you how to make a portal box with the following components:\n    1 - portal box frame\n    1 - titanium plate\n    2 - plutonium rods\n    6 - short lengths of copper wire\n    1 - tesla generator assembly\n    2 - class III lasers\n    2 - electromagnetic dissipation assemblies\n    1 - multi-chip module I\n    1 - multi-chip module II\n    6 - nanopacitors\n    5 - transistors\n    4 - diodes\n    2 - transformers\n    1 - bag of high quality nanotubes\n    2 - superconductor rings\n    1 - electrical cord\n    1 - blue tamagotchi\n    1 - keypad circuit\n    1 - broken LCD\nMaking this would take serious expertise in craft, good familiarity with hack, and a complete mastery of science.\nYou realize you'd have to make this on a particle accelerator bench."
+    "verbatim": "'schematic for a portal box'.\nThis series of papers explains, through no shortage of technical diagrams and jargon, how to fit a metal box with electronic hardware for generating portals within it.\nIt tells you how to make a portal box with the following components:\n    1 - portal box frame\n    1 - titanium plate\n    2 - plutonium rods\n    6 - short lengths of copper wire\n    1 - tesla generator assembly\n    2 - class III lasers\n    2 - electromagnetic dissipation assemblies\n    1 - multi-chip module I\n    1 - multi-chip module II\n    6 - nanopacitors\n    5 - transistors\n    4 - diodes\n    2 - transformers\n    1 - bag of high quality nanotubes\n    2 - superconductor rings\n    1 - electrical cord\n    1 - blue tamagotchi\n    1 - keypad circuit\n    1 - broken LCD\nMaking this would take serious expertise in craft, good familiarity with hack, and a complete mastery of science.\nYou realize you'd have to make this on a particle accelerator bench.",
+    "titlePrefix": "Schematic for a ",
+    "titleSubject": "Portal Box"
   },
   {
     "id": "schematic-proton-pack",
@@ -690,6 +714,8 @@
     "workstation": "Particle Accelerator Bench",
     "tags": ["unverified"],
     "sourceId": "maimais-black-book",
-    "verbatim": "'diagram for a proton pack'.\nA marker-inscribed set of instructions on a faded patch of cement-colored cloth on how to make a ghost-busting machine.\nIt tells you how to make a generic proton pack with the following components:\n    3 - bags of salt\n    3 - iron bars\n    2 - LEDs\n    2 - rusted radiators\n    1 - spraycan\n    1 - actuated valve\n    1 - broken toaster\n    1 - plastic tubing\n    1 - steel pipe cap\n    1 - aluminum plate\n    1 - reinforced flex tube\n    1 - Mk I PK trap\n    1 - aluminum thermos\nMaking this would take expertise in craft and expertise in science.\nYou realize you'd have to make this on a particle accelerator bench."
+    "verbatim": "'diagram for a proton pack'.\nA marker-inscribed set of instructions on a faded patch of cement-colored cloth on how to make a ghost-busting machine.\nIt tells you how to make a generic proton pack with the following components:\n    3 - bags of salt\n    3 - iron bars\n    2 - LEDs\n    2 - rusted radiators\n    1 - spraycan\n    1 - actuated valve\n    1 - broken toaster\n    1 - plastic tubing\n    1 - steel pipe cap\n    1 - aluminum plate\n    1 - reinforced flex tube\n    1 - Mk I PK trap\n    1 - aluminum thermos\nMaking this would take expertise in craft and expertise in science.\nYou realize you'd have to make this on a particle accelerator bench.",
+    "titlePrefix": "Diagram for a ",
+    "titleSubject": "Proton Pack"
   }
 ]

@@ -7,12 +7,12 @@ description: Item and object reference pages.
 <p class="lede measure-wide muted">Item and object reference pages. Items link back to the recipes and schematics that use them.</p>
 
 {% if items.length %}
-<ul class="record-list">
+<ul class="list mt4">
   {% for item in items %}
-  <li class="record-list-item pv3 bb">
-    <a class="record-link" href="{{ ('/items/' + item.id + '/') | url }}">{{ item.name }}</a>
+  <li class="pv3 bb">
+    <a class="f4 fw6" href="{{ ('/items/' + item.id + '/') | url }}">{{ item.name }}</a>
     <p class="muted mt2 mb0">{{ item.description }}</p>
-    <p class="record-meta">
+    <p class="flex flex-wrap gap-4 mt2 mb0 f6 muted">
       <span>v{{ item.version }}</span>
       <span>Updated {{ item.lastUpdated }}</span>
     </p>

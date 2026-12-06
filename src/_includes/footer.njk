@@ -1,0 +1,29 @@
+<footer class="bg-surface bt mt4">
+  <div class="wrap pv4">
+    <div class="ba bg-surface">
+      <p class="titlebox-title dib f6 fw6 ttu tracked term-orange bg-surface ph2">notice</p>
+      <p class="ma0 ph3 pb3 muted f6">This site heavily uses AI-assisted generation and may contain errors; verify against in-game or shard sources. NeoHellMOO is not affiliated with this site.</p>
+    </div>
+  </div>
+  <div class="bg-site bt">
+    <div class="wrap pv2 f6 muted tr">
+      <span class="term-green">$</span> build v{{ build.version }} · {{ build.generatedAt }}
+    </div>
+  </div>
+  <style>
+    .titlebox-title {
+      margin: 0 0 0 var(--size-3);
+      transform: translateY(-0.7em);
+    }
+
+    .titlebox-title::before {
+      content: "[ ";
+      color: var(--stone-6);
+    }
+
+    .titlebox-title::after {
+      content: " ]";
+      color: var(--stone-6);
+    }
+  </style>
+</footer>

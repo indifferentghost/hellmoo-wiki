@@ -37,6 +37,7 @@ nub run typecheck    # TypeScript type check (tsc --noEmit)
   - `noConsole` is an **error** (production-safe code; avoid console output).
   - Unused imports/variables/parameters are errors.
   - Prefer `import type` / `export type`, `node:` import protocol, block statements, and `const`.
+- **CSS:** Prefer [Tachyons](https://tachyons.io/) primitives/utilities (and existing generated utilities) over writing new custom CSS. Add missing primitives to `scripts/generate-css.ts` when needed; keep only truly component-specific styles local.
 - Run `nub run check` and `nub run typecheck` before finishing changes.
 
 ## Project Structure
@@ -47,8 +48,9 @@ Current:
 .
 ├── .github/workflows/pages.yml  # GitHub Pages build/deploy workflow
 ├── src/
-│   ├── _data/                   # Global typed Eleventy data (site metadata)
-│   │   ├── site.json            # Site metadata/forks
+│   ├── _data/                   # Global Eleventy data (site metadata + content flatfiles)
+│   │   ├── site.json            # Site metadata (name/description/url)
+│   │   ├── forks.json           # Fork/connection data (shown on home page)
 │   │   ├── schematics.json      # Schematic flatfile (source records)
 │   │   ├── items.json           # Item/object flatfile (source records)
 │   │   └── resources.json       # Source/resource entries (e.g. MaiMai's Black Book)

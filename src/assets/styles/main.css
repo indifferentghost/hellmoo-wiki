@@ -99,10 +99,6 @@ details summary:hover {
 .eyebrow a { color: var(--term-blue); }
 .eyebrow a::before { content: "cd "; color: var(--term-green); }
 
-.record-list { list-style: none; margin: var(--size-4) 0 0; padding: 0; }
-.record-list-item { border-bottom: 1px solid var(--site-line); }
-.record-link { font-size: var(--font-size-1); font-weight: var(--font-weight-6); color: var(--term-aqua); }
-.record-meta { display: flex; gap: var(--size-4); flex-wrap: wrap; margin: var(--size-2) 0 0; font-size: var(--font-size-0); color: var(--site-muted); }
 
 .meta-grid {
   display: grid;
@@ -134,9 +130,22 @@ details summary:hover {
   color: var(--stone-3);
 }
 
-.footer-grid { display: grid; gap: var(--size-4); }
-@media (min-width: 48rem) { .footer-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); } }
-.term-green { color: var(--term-green); }
-.footer-label { display: inline-block; min-width: 5.5rem; color: var(--term-orange); }
-.footer-label::before { content: "["; color: var(--stone-6); }
-.footer-label::after { content: "] "; color: var(--stone-6); }
+
+/* Shared small components */
+.tag {
+  display: inline-block;
+  padding: 0.1rem 0.6rem;
+  font-size: var(--font-size-0);
+  border: 1px solid var(--stone-7);
+  background: var(--site-surface-2);
+  color: var(--stone-3);
+}
+
+.tag::before { content: "["; color: var(--stone-6); }
+.tag::after { content: "]"; color: var(--stone-6); }
+
+.tag-unverified {
+  background: color-mix(in srgb, var(--term-yellow) 12%, var(--site-surface-2));
+  border-color: color-mix(in srgb, var(--term-yellow) 40%, var(--stone-8));
+  color: var(--term-yellow);
+}

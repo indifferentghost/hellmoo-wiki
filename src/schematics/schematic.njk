@@ -12,17 +12,17 @@ eleventyComputed:
 ---
 <article>
   <p class="eyebrow mt0"><a href="{{ '/schematics/' | url }}">Schematics</a></p>
-  <h1 class="mt2 mb0 schematic-title">
-    <span class="schematic-hash" aria-hidden="true">#</span>
+  <h1 class="mt2 mb0 schematic-title flex items-start gap-2">
+    <span class="schematic-hash term-green fw7" aria-hidden="true">#</span>
     <span class="schematic-title-text">
-      {% if schematic.titlePrefix %}<span class="db f4 muted fw4 schematic-prefix">{{ schematic.titlePrefix }}</span>{% endif %}
-      <span class="db f1 schematic-subject">{{ schematic.titleSubject or schematic.name }}</span>
+      {% if schematic.titlePrefix %}<span class="db f4 muted fw4 mb1">{{ schematic.titlePrefix }}</span>{% endif %}
+      <span class="db f1">{{ schematic.titleSubject or schematic.name }}</span>
     </span>
   </h1>
   <p class="lede measure-wide f3 muted mt3">{{ schematic.description }}</p>
 
   {% if schematic.tags and schematic.tags.length %}
-  <ul class="tag-list" aria-label="Tags">
+  <ul class="list pa0 mt3 mb0 flex flex-wrap gap-2" aria-label="Tags">
     {% for tag in schematic.tags %}
     <li class="tag tag-{{ tag | slugify }}">{{ tag }}</li>
     {% endfor %}
@@ -68,10 +68,10 @@ eleventyComputed:
   {% if schematic.components and schematic.components.length %}
   <section class="mt4">
     <h2 class="f2 mb0">Components</h2>
-    <ul class="component-list">
+    <ul class="list pa0 mt4 mb0">
       {% for component in schematic.components %}
       <li class="pv3 bb">
-        <span class="component-qty">{% if component.unit %}{{ component.quantity }}{{ component.unit }} of{% else %}{{ component.quantity }} ×{% endif %}</span>
+        <span class="component-qty dib f6 mono">{% if component.unit %}{{ component.quantity }}{{ component.unit }} of{% else %}{{ component.quantity }} ×{% endif %}</span>
         <a href="{{ ('/items/' + component.slug + '/') | url }}">{{ component.name }}</a>
       </li>
       {% endfor %}
@@ -102,21 +102,13 @@ eleventyComputed:
   </section>
 
   <style>
-    .schematic-title {
-      display: flex;
-      align-items: flex-start;
-      gap: var(--size-2);
-    }
-
     .schematic-title::before {
       content: none;
     }
 
     .schematic-hash {
-      color: var(--term-green);
       font-size: clamp(2.6rem, 6vw, 3.5rem);
       line-height: 0.95;
-      font-weight: var(--font-weight-7);
       flex: 0 0 auto;
       margin-top: 0.05em;
     }
@@ -125,29 +117,10 @@ eleventyComputed:
       min-width: 0;
     }
 
-    .schematic-prefix {
-      margin-bottom: 0.15rem;
-    }
 
-    .tag-list { display: flex; gap: var(--size-2); flex-wrap: wrap; list-style: none; margin: var(--size-3) 0 0; padding: 0; }
-    .tag {
-      display: inline-block;
-      padding: 0.1rem 0.6rem;
-      font-size: var(--font-size-0);
-      border: 1px solid var(--stone-7);
-      border-radius: 0;
-      background: var(--site-surface-2);
-      color: var(--stone-3);
+    .component-qty {
+      min-width: 4.5rem;
+      color: var(--term-purple);
     }
-    .tag::before { content: "["; color: var(--stone-6); }
-    .tag::after { content: "]"; color: var(--stone-6); }
-    .tag-unverified {
-      background: color-mix(in srgb, var(--term-yellow) 12%, var(--site-surface-2));
-      border-color: color-mix(in srgb, var(--term-yellow) 40%, var(--stone-8));
-      color: var(--term-yellow);
-    }
-
-    .component-list { list-style: none; margin: var(--size-4) 0 0; padding: 0; }
-    .component-qty { display: inline-block; min-width: 4.5rem; color: var(--term-purple); font-family: var(--font-mono); font-size: var(--font-size-0); }
   </style>
 </article>

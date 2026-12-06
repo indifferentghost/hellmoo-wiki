@@ -64,9 +64,15 @@ const fontWeights: Record<string, string> = {
 
 const colors: Record<string, string> = {
   'bg-surface': 'var(--site-surface)',
+  'bg-surface-2': 'var(--site-surface-2)',
+  'bg-site': 'var(--site-bg)',
   muted: 'var(--site-muted)',
   accent: 'var(--site-accent)',
   text: 'var(--site-text)',
+  'term-green': 'var(--term-green)',
+  'term-orange': 'var(--term-orange)',
+  'term-yellow': 'var(--term-yellow)',
+  'term-aqua': 'var(--term-aqua)',
 };
 
 const borderRules: UtilityRule[] = [
@@ -88,6 +94,7 @@ const staticRules: UtilityRule[] = [
   },
   { selector: '.flex', declarations: { display: 'flex' } },
   { selector: '.flex-wrap', declarations: { 'flex-wrap': 'wrap' } },
+  { selector: '.items-start', declarations: { 'align-items': 'flex-start' } },
   { selector: '.items-baseline', declarations: { 'align-items': 'baseline' } },
   { selector: '.items-center', declarations: { 'align-items': 'center' } },
   { selector: '.justify-between', declarations: { 'justify-content': 'space-between' } },
@@ -102,6 +109,13 @@ const staticRules: UtilityRule[] = [
   { selector: '.lh-copy', declarations: { 'line-height': '1.7' } },
   { selector: '.measure', declarations: { 'max-width': '60ch' } },
   { selector: '.measure-wide', declarations: { 'max-width': '72ch' } },
+  { selector: '.tl', declarations: { 'text-align': 'left' } },
+  { selector: '.tr', declarations: { 'text-align': 'right' } },
+  { selector: '.tc', declarations: { 'text-align': 'center' } },
+  { selector: '.ttu', declarations: { 'text-transform': 'uppercase' } },
+  { selector: '.tracked', declarations: { 'letter-spacing': '0.06em' } },
+  { selector: '.overflow-x-auto', declarations: { 'overflow-x': 'auto' } },
+  { selector: '.ws-pre-wrap', declarations: { 'white-space': 'pre-wrap' } },
 ];
 
 function formatRule(rule: UtilityRule): string {
@@ -157,40 +171,44 @@ function buildColorRules(): UtilityRule[] {
 }
 
 export function buildCss(): string {
+  const layoutSelectors = new Set([
+    '.wrap',
+    '.flex',
+    '.flex-wrap',
+    '.items-start',
+    '.items-baseline',
+    '.items-center',
+    '.justify-between',
+    '.db',
+    '.dib',
+    '.di',
+    '.overflow-x-auto',
+  ]);
+  const typographySelectors = new Set([
+    '.serif',
+    '.sans',
+    '.mono',
+    '.lh-copy',
+    '.measure',
+    '.measure-wide',
+    '.list',
+    '.link-plain',
+    '.tl',
+    '.tr',
+    '.tc',
+    '.ttu',
+    '.tracked',
+    '.ws-pre-wrap',
+  ]);
+
   const sections: Array<{ title: string; rules: UtilityRule[] }> = [
-    {
-      title: 'Layout',
-      rules: staticRules.filter((rule) =>
-        [
-          '.wrap',
-          '.flex',
-          '.flex-wrap',
-          '.items-baseline',
-          '.items-center',
-          '.justify-between',
-          '.db',
-          '.dib',
-          '.di',
-        ].includes(rule.selector),
-      ),
-    },
+    { title: 'Layout', rules: staticRules.filter((rule) => layoutSelectors.has(rule.selector)) },
     { title: 'Spacing', rules: buildSpacingRules() },
     { title: 'Gap', rules: buildGapRules() },
     {
       title: 'Typography',
       rules: [
-        ...staticRules.filter((rule) =>
-          [
-            '.serif',
-            '.sans',
-            '.mono',
-            '.lh-copy',
-            '.measure',
-            '.measure-wide',
-            '.list',
-            '.link-plain',
-          ].includes(rule.selector),
-        ),
+        ...staticRules.filter((rule) => typographySelectors.has(rule.selector)),
         ...buildFontSizeRules(),
         ...buildFontWeightRules(),
       ],

@@ -1,26 +1,25 @@
 ---
 layout: layouts/base.njk
 title: Home
-description: A community reference wiki for NeoHellmoo and other HellMOO forks.
+description: A community reference wiki for HellMOO items, schematics, and shard-sourced data.
 ---
 <h1 class="f1 mt0">HellMOO Wiki</h1>
 <p class="lede measure-wide f3 muted">
-  A community reference wiki for <strong>NeoHellmoo</strong>, with room for other HellMOO/MOO forks.
-  This site is being built as a shard-backed reference for objects, recipes, and schematics.
+  A community reference for HellMOO items, schematics, and shard-sourced data.
 </p>
 
 <section class="mt4">
   <h2 class="f2">Reference sections</h2>
-  <ul class="card-list">
-    <li class="card">
+  <ul class="card-list list mt4">
+    <li class="pa4 bg-surface ba">
       <h3 class="mt0 mb0 f3"><a href="{{ '/items/' | url }}">Items</a></h3>
       <p class="mt2 mb0 muted">Objects and components referenced by recipes and schematics.</p>
     </li>
-    <li class="card">
+    <li class="pa4 bg-surface ba">
       <h3 class="mt0 mb0 f3"><a href="{{ '/recipes/' | url }}">Recipes</a></h3>
       <p class="mt2 mb0 muted">Recipe lists with linked item inputs and outputs.</p>
     </li>
-    <li class="card">
+    <li class="pa4 bg-surface ba">
       <h3 class="mt0 mb0 f3"><a href="{{ '/schematics/' | url }}">Schematics</a></h3>
       <p class="mt2 mb0 muted">Schematic component lists with links to each required object.</p>
     </li>
@@ -29,8 +28,8 @@ description: A community reference wiki for NeoHellmoo and other HellMOO forks.
 
 <section class="mt4">
   <h2 class="f2">Forks / connections</h2>
-  <div class="table-wrap mt3">
-    <table>
+  <div class="overflow-x-auto ba mt3">
+    <table class="data-table">
       <thead>
         <tr>
           <th>Fork</th>
@@ -39,7 +38,7 @@ description: A community reference wiki for NeoHellmoo and other HellMOO forks.
         </tr>
       </thead>
       <tbody>
-        {% for fork in site.forks %}
+        {% for fork in forks %}
         <tr>
           <td>{{ fork.name }}</td>
           <td>
@@ -62,21 +61,30 @@ description: A community reference wiki for NeoHellmoo and other HellMOO forks.
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
     gap: var(--size-4);
-    list-style: none;
-    margin: var(--size-4) 0 0;
-    padding: 0;
   }
 
-  .card {
-    padding: var(--size-4);
+  .card-list h3 a::before {
+    content: "./";
+    color: var(--term-green);
+  }
+
+  .data-table {
+    width: 100%;
+    border-collapse: collapse;
     background: var(--site-surface);
-    border: 1px solid var(--site-line);
   }
 
-  .card h3 a::before { content: "./"; color: var(--term-green); }
+  .data-table th,
+  .data-table td {
+    padding: var(--size-3);
+    border: 1px solid var(--site-line);
+    text-align: left;
+    vertical-align: top;
+  }
 
-  .table-wrap { overflow-x: auto; border: 1px solid var(--site-line); }
-  table { width: 100%; border-collapse: collapse; background: var(--site-surface); }
-  th, td { padding: var(--size-3); border: 1px solid var(--site-line); text-align: left; vertical-align: top; }
-  th { background: var(--site-surface-2); color: var(--term-yellow); font-weight: var(--font-weight-6); }
+  .data-table th {
+    background: var(--site-surface-2);
+    color: var(--term-yellow);
+    font-weight: var(--font-weight-6);
+  }
 </style>

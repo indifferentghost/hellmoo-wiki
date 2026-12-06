@@ -14,7 +14,7 @@
       <div class="wrap pv4 flex flex-wrap items-baseline justify-between gap-4">
         <p class="mt0 mb0 f3 fw7"><a class="link-plain" href="{{ '/' | url }}">{{ site.name }}</a></p>
         <nav aria-label="Primary">
-          <ul class="list pa0 flex flex-wrap gap-4">
+          <ul class="list flex flex-wrap gap-4">
             <li><a href="{{ '/' | url }}">Home</a></li>
             <li><a href="{{ '/items/' | url }}">Items</a></li>
             <li><a href="{{ '/recipes/' | url }}">Recipes</a></li>
@@ -28,18 +28,6 @@
       {{ content | safe }}
     </main>
 
-    <footer class="bt pv4 bg-surface muted">
-      <div class="wrap footer-grid">
-        <div>
-          <p class="mt0 mb0 fw6" style="color: var(--stone-1);"><span class="term-green">$</span> {{ site.name }}</p>
-          <p class="mt2 mb0 f6">{{ site.description }}</p>
-        </div>
-        <div class="f6">
-          <p class="mt0 mb0"><span class="footer-label">notice</span> AI-assisted reference; verify against in-game or shard sources.</p>
-          <p class="mt2 mb0"><span class="footer-label">affiliation</span> NeoHellMOO is not affiliated with this site.</p>
-          <p class="mt2 mb0"><span class="footer-label">build</span> v{{ build.version }} · {{ build.generatedAt }}</p>
-        </div>
-      </div>
-    </footer>
+    {% include "footer.njk" %}
   </body>
 </html>

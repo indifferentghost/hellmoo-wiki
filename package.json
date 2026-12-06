@@ -1,0 +1,29 @@
+{
+  "name": "hellmoo",
+  "version": "0.0.1",
+  "type": "module",
+  "packageManager": "nub@0.10.0",
+  "devEngines": {
+    "packageManager": {
+      "name": "nub",
+      "version": "^0.10.0",
+      "onFail": "ignore"
+    }
+  },
+  "scripts": {
+    "start": "nub index.ts",
+    "lint": "biome lint .",
+    "lint:fix": "biome lint --write .",
+    "format": "biome format --write .",
+    "format:check": "biome format .",
+    "check": "biome check .",
+    "check:fix": "biome check --write .",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.10",
+    "@nubjs/types": ">=0.4.13 <=0.10.0",
+    "@types/node": "^26",
+    "typescript": "^7"
+  }
+}

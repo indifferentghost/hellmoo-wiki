@@ -24,9 +24,7 @@
     ],
     "skill": "Good familiarity with craft",
     "workstation": "Gunsmith's Workbench",
-    "tags": [
-      "unverified"
-    ],
+    "tags": ["unverified"],
     "sourceId": "maimais-black-book",
     "verbatim": "'protocol for a Viper 12mm pistol'.\nA set of blueprints describing how to modify a Hammerhead 12mm in to a Viper 12mm.\nIt tells you how to make a Viper 12mm automatic pistol with the following components:\n    1 - 12mm pistol\n    1 - firearm sight assembly\nMaking this would take good familiarity with craft.\nYou realize you'd have to make this on a gunsmith's workbench.",
     "titlePrefix": "Protocol for a ",
@@ -62,9 +60,7 @@
     ],
     "skill": "Serious expertise in craft",
     "workstation": "Blacksmith's Forge",
-    "tags": [
-      "unverified"
-    ],
+    "tags": ["unverified"],
     "sourceId": "maimais-black-book",
     "verbatim": "'protocol for a boss springsteel'.\nA sheet of paper with a bruce springsteel retempering process described on it.\nIt tells you how to make a boss springsteel with the following components:\n    1 - bruce springsteel\n    1 - length of springsteel\n    1 - grindwheel\nMaking this would take serious expertise in craft.\nYou realize you'd have to make this on a blacksmith's forge.",
     "titlePrefix": "Protocol for a ",
@@ -101,9 +97,7 @@
     ],
     "skill": "Serious expertise in craft and good familiarity with science",
     "workstation": "Electronics Workbench",
-    "tags": [
-      "unverified"
-    ],
+    "tags": ["unverified"],
     "sourceId": "maimais-black-book",
     "verbatim": "'protocol for a combustor hammer'.\nA detailed schematic describing how to modify a piston hammer to use fuel.\nIt tells you how to make a combustor hammer with the following components:\n    1 - piston hammer\n    2 - butane canisters\n  5u of gasoline\nMaking this would take serious expertise in craft and good familiarity with science.\nYou realize you'd have to make this on an electronics workbench.",
     "titlePrefix": "Protocol for a ",
@@ -139,9 +133,7 @@
     ],
     "skill": "Good familiarity with craft",
     "workstation": "Gunsmith's Workbench",
-    "tags": [
-      "unverified"
-    ],
+    "tags": ["unverified"],
     "sourceId": "maimais-black-book",
     "verbatim": "'protocol for an AR-17 rifle'.\nA sheet of blueprints describing how to modify an AK-7 rifle.\nIt tells you how to make an AR-17 rifle with the following components:\n    1 - AK-7 rifle\n    1 - short steel pipe\n    1 - firearm sight assembly\nMaking this would take good familiarity with craft.\nYou realize you'd have to make this on a gunsmith's workbench.",
     "titlePrefix": "Protocol for an ",
@@ -177,9 +169,7 @@
     ],
     "skill": "Good familiarity with craft",
     "workstation": "Carpentry Workbench",
-    "tags": [
-      "unverified"
-    ],
+    "tags": ["unverified"],
     "sourceId": "maimais-black-book",
     "verbatim": "'protocol for a large scythe'.\nA crumpled piece of paper that shows how to make a combat-worthy scythe.\nIt tells you how to make a large scythe with the following components:\n    1 - assegai\n    1 - rusty scythe\n    1 - grindwheel\nMaking this would take good familiarity with craft.\nYou realize you'd have to make this on a carpentry workbench.",
     "titlePrefix": "Protocol for a ",
@@ -210,9 +200,7 @@
     ],
     "skill": "Expertise in craft",
     "workstation": "Particle Accelerator Bench",
-    "tags": [
-      "unverified"
-    ],
+    "tags": ["unverified"],
     "sourceId": "maimais-black-book",
     "verbatim": "'protocol for a pair of edison gauntlets'.\nA sheet of schematics in red ink, showing how to mold additional titanium to a pair of tesla gauntlets.\nIt tells you how to make a pair of edison gauntlets with the following components:\n    1 - pair of tesla gauntlets\n    2 - titanium plates\nMaking this would take expertise in craft.\nYou realize you'd have to make this on a particle accelerator bench.",
     "titlePrefix": "Protocol for a ",
@@ -248,9 +236,7 @@
     ],
     "skill": "Good familiarity with craft",
     "workstation": "Electronics Workbench",
-    "tags": [
-      "unverified"
-    ],
+    "tags": ["unverified"],
     "sourceId": "maimais-black-book",
     "verbatim": "'protocol for a flash whip'.\nA complicated schematic with details on how to improve the generator inside of a blacklash.\nIt tells you how to make a flash whip with the following components:\n    1 - blacklash\n    1 - shock generator\n    1 - broken battery pack\nMaking this would take good familiarity with craft.\nYou realize you'd have to make this on an electronics workbench.",
     "titlePrefix": "Protocol for a ",
@@ -291,9 +277,7 @@
     ],
     "skill": "Expertise in craft and expertise in science",
     "workstation": "Particle Accelerator Bench",
-    "tags": [
-      "unverified"
-    ],
+    "tags": ["unverified"],
     "sourceId": "maimais-black-book",
     "verbatim": "'schematic for tesla gauntlets'.\nA schematic detailing how to make a pair of electrified gauntlets.\nIt tells you how to make a pair of tesla gauntlets with the following components:\n    2 - electromagnetic dissipation assemblies\n    8 - titanium plates\n    2 - powergloves\n    1 - tesla generator assembly\nMaking this would take expertise in craft and expertise in science.\nYou realize you'd have to make this on a particle accelerator bench.",
     "titlePrefix": "Schematic for ",
@@ -354,9 +338,7 @@
     ],
     "skill": "Massive expertise in craft and a complete mastery of science",
     "workstation": "Particle Accelerator Bench",
-    "tags": [
-      "unverified"
-    ],
+    "tags": ["unverified"],
     "sourceId": "maimais-black-book",
     "verbatim": "'schematics for a desolator'.\nAn intricate set of blueprints for the desolator weaponized emission cannon.\nIt tells you how to make a desolator with the following components:\n    4 - energy arrays\n    3 - gold wires\n    2 - bricks of quick-mold plastic\n    2 - keypad circuits\n    1 - laser focusing array\n    1 - desolator body\n    1 - advanced firing mechanism\n    1 - broken LCD\nMaking this would take massive expertise in craft and a complete mastery of science.\nYou realize you'd have to make this on a particle accelerator bench.",
     "titlePrefix": "Schematics for a ",
@@ -407,9 +389,7 @@
     ],
     "skill": "Serious expertise in craft, good familiarity with rifles, and serious expertise in science",
     "workstation": "Particle Accelerator Bench",
-    "tags": [
-      "unverified"
-    ],
+    "tags": ["unverified"],
     "sourceId": "maimais-black-book",
     "verbatim": "'schematics for a plasma rifle'.\nNear-incomprehensible metal-imprinted schematics that document the creation of a phased plasma weapon.\nIt tells you how to make a plasma rifle with the following components:\n    1 - fire control circuitry\n    1 - firing activation system\n    1 - heat dissipation assembly\n    1 - heat-resistant metal\n    1 - magnetic containment system\n    1 - plasma pre-charge system\nMaking this would take serious expertise in craft, good familiarity with rifles, and serious expertise in science.\nYou realize you'd have to make this on a particle accelerator bench.",
     "titlePrefix": "Schematics for a ",
@@ -530,9 +510,7 @@
     ],
     "skill": "Serious expertise in craft, serious expertise in science, and a little knowledge of rifles",
     "workstation": "Particle Accelerator Bench",
-    "tags": [
-      "unverified"
-    ],
+    "tags": ["unverified"],
     "sourceId": "maimais-black-book",
     "verbatim": "'schematics for a tesla rifle'.\nA sheet of blueprints for an advanced electricity-discharging mechanism.\nIt tells you how to make a tesla rifle with the following components:\n   10 - capacitors\n   10 - transistors\n   10 - relays\n   10 - diodes\n   10 - quartz crystals\n    4 - glass tubes\n    4 - o-rings\n    4 - gold wires\n    4 - short lengths of copper wire\n    3 - electromagnetic dissipation assemblies\n    3 - tesla generator assemblies\n    2 - short steel pipes\n    1 - grindwheel\n    1 - ceramic plate\n    1 - brick of quick-mold plastic\n    1 - long steel pipe\n    1 - superconductor ring\n    1 - class III laser\n    1 - firearm trigger assembly\n    1 - force shock absorption assembly\nMaking this would take serious expertise in craft, serious expertise in science, and a little knowledge of rifles.\nYou realize you'd have to make this on a particle accelerator bench.",
     "titlePrefix": "Schematics for a ",
@@ -648,9 +626,7 @@
     ],
     "skill": "Serious expertise in craft, good familiarity with hack, and a complete mastery of science",
     "workstation": "Particle Accelerator Bench",
-    "tags": [
-      "unverified"
-    ],
+    "tags": ["unverified"],
     "sourceId": "maimais-black-book",
     "verbatim": "'schematic for a portal box'.\nThis series of papers explains, through no shortage of technical diagrams and jargon, how to fit a metal box with electronic hardware for generating portals within it.\nIt tells you how to make a portal box with the following components:\n    1 - portal box frame\n    1 - titanium plate\n    2 - plutonium rods\n    6 - short lengths of copper wire\n    1 - tesla generator assembly\n    2 - class III lasers\n    2 - electromagnetic dissipation assemblies\n    1 - multi-chip module I\n    1 - multi-chip module II\n    6 - nanopacitors\n    5 - transistors\n    4 - diodes\n    2 - transformers\n    1 - bag of high quality nanotubes\n    2 - superconductor rings\n    1 - electrical cord\n    1 - blue tamagotchi\n    1 - keypad circuit\n    1 - broken LCD\nMaking this would take serious expertise in craft, good familiarity with hack, and a complete mastery of science.\nYou realize you'd have to make this on a particle accelerator bench.",
     "titlePrefix": "Schematic for a ",
@@ -736,9 +712,7 @@
     ],
     "skill": "Expertise in craft and expertise in science",
     "workstation": "Particle Accelerator Bench",
-    "tags": [
-      "unverified"
-    ],
+    "tags": ["unverified"],
     "sourceId": "maimais-black-book",
     "verbatim": "'diagram for a proton pack'.\nA marker-inscribed set of instructions on a faded patch of cement-colored cloth on how to make a ghost-busting machine.\nIt tells you how to make a generic proton pack with the following components:\n    3 - bags of salt\n    3 - iron bars\n    2 - LEDs\n    2 - rusted radiators\n    1 - spraycan\n    1 - actuated valve\n    1 - broken toaster\n    1 - plastic tubing\n    1 - steel pipe cap\n    1 - aluminum plate\n    1 - reinforced flex tube\n    1 - Mk I PK trap\n    1 - aluminum thermos\nMaking this would take expertise in craft and expertise in science.\nYou realize you'd have to make this on a particle accelerator bench.",
     "titlePrefix": "Diagram for a ",
@@ -781,9 +755,7 @@
     "version": 1,
     "added": "2026-12-07",
     "lastUpdated": "2026-12-07",
-    "tags": [
-      "unverified"
-    ],
+    "tags": ["unverified"],
     "sourceId": "maimais-black-book",
     "verbatim": "diagram for a positronic GPS.\nA printed schematic showing how to build something.\nIt tells you how to make a positronic GPS unit with the following components:\n    1 - GPS\n    1 - multi-chip module I\n    1 - confabulator\n    3 - transistors\nMaking this would take expertise in craft, expertise in hack, and decent familiarity with science."
   },
@@ -824,9 +796,7 @@
     "version": 1,
     "added": "2026-12-07",
     "lastUpdated": "2026-12-07",
-    "tags": [
-      "unverified"
-    ],
+    "tags": ["unverified"],
     "sourceId": "maimais-black-book",
     "verbatim": "diagram for a positronic PK illuminator.\nA printed diagram on how to increase the capabilities of a PK illuminator with specific components.\nIt tells you how to make a positronic PK illuminator with the following components:\n    1 - PK illuminator\n    1 - multi-chip module I\n    1 - energy array\n    3 - relays\nMaking this would take expertise in craft, expertise in science, and decent familiarity with hack."
   },
@@ -867,9 +837,7 @@
     "version": 1,
     "added": "2026-12-07",
     "lastUpdated": "2026-12-07",
-    "tags": [
-      "unverified"
-    ],
+    "tags": ["unverified"],
     "sourceId": "maimais-black-book",
     "verbatim": "diagram for a thumper.\nA printed schematic showing how to build something.\nIt tells you how to make a thumper with the following components:\n    8 - small loudspeakers\n    2 - broken battery packs\n    1 - titanium plate\n    2 - short lengths of copper wire\nMaking this would take expertise in craft."
   },
@@ -900,9 +868,7 @@
     "version": 1,
     "added": "2026-12-07",
     "lastUpdated": "2026-12-07",
-    "tags": [
-      "unverified"
-    ],
+    "tags": ["unverified"],
     "sourceId": "maimais-black-book",
     "verbatim": "instructions for cutting emerald lenses.\nA slightly stained recipe with dotted lines indicating where to cut specifically, and in which way to polish for optimum shine.\nIt tells you how to make an emerald lens with the following components:\n    1 - emerald\n    1 - grindwheel\nMaking this would take a complete mastery of craft."
   },
@@ -933,9 +899,7 @@
     "version": 1,
     "added": "2026-12-07",
     "lastUpdated": "2026-12-07",
-    "tags": [
-      "unverified"
-    ],
+    "tags": ["unverified"],
     "sourceId": "maimais-black-book",
     "verbatim": "instructions for cutting ruby lenses.\nA slightly stained recipe with dotted lines indicating where to cut specifically, and in which way to polish for optimum shine.\nIt tells you how to make a ruby lens with the following components:\n    1 - ruby\n    1 - grindwheel\nMaking this would take a complete mastery of craft."
   },
@@ -966,9 +930,7 @@
     "version": 1,
     "added": "2026-12-07",
     "lastUpdated": "2026-12-07",
-    "tags": [
-      "unverified"
-    ],
+    "tags": ["unverified"],
     "sourceId": "maimais-black-book",
     "verbatim": "instructions for cutting sapphire lenses.\nA slightly stained recipe with dotted lines indicating where to cut specfically, and in which way to polish for optimum shine.\nIt tells you how to make a sapphire lens with the following components:\n    1 - sapphire\n    1 - grindwheel\nMaking this would take a complete mastery of craft."
   },
@@ -1009,9 +971,7 @@
     "version": 1,
     "added": "2026-12-07",
     "lastUpdated": "2026-12-07",
-    "tags": [
-      "unverified"
-    ],
+    "tags": ["unverified"],
     "sourceId": "maimais-black-book",
     "verbatim": "instructions for making a portal box receiver.\nA printed sheet of instructions that explains how to take apart a portal box and retrofit it into a wall-mounted device.\nIt tells you how to make a portal box receiver with the following components:\n    1 - portal box\n    4 - titanium plates\n    4 - short lengths of copper wire\n    5 - bricks of quick-mold plastic\nMaking this would take expertise in craft and good familiarity with science."
   },
@@ -1042,9 +1002,7 @@
     "version": 1,
     "added": "2026-12-07",
     "lastUpdated": "2026-12-07",
-    "tags": [
-      "unverified"
-    ],
+    "tags": ["unverified"],
     "sourceId": "maimais-black-book",
     "verbatim": "pattern for grinding optical lenses.\nA diagram detailing how to grind quartz crystals into light-bending optics. Neat!\nIt tells you how to make a quartz lens with the following components:\n    1 - quartz crystal\n    1 - grindwheel\nMaking this would take good familiarity with craft."
   },
@@ -1095,9 +1053,7 @@
     "version": 1,
     "added": "2026-12-07",
     "lastUpdated": "2026-12-07",
-    "tags": [
-      "unverified"
-    ],
+    "tags": ["unverified"],
     "sourceId": "maimais-black-book",
     "verbatim": "read the schematic for a blacklash.\nA schematic detailing the manufacture of a very advanced whip.\nIt tells you how to make a blacklash with the following components:\n    3 - bat wings\n    2 - titanium bars\n    2 - vines\n    1 - monowire serrator\n    1 - ceramic plate\n    1 - length of rusty razor ribbon\nMaking this would take expertise in craft, decent familiarity with whip, and good familiarity with science."
   },
@@ -1133,9 +1089,7 @@
     "version": 1,
     "added": "2026-12-07",
     "lastUpdated": "2026-12-07",
-    "tags": [
-      "unverified"
-    ],
+    "tags": ["unverified"],
     "sourceId": "maimais-black-book",
     "verbatim": "read the schematic for a butane flame mod.\nNew from KillCo! The do-it-yourself butane flame modification kit! Shoot and burn your friends OR enemies. Not approved for use in all states.\nIt tells you how to make a butane flame kit with the following components:\n    2 - piezoelectric ignition circuits\n    2 - liquid reservoir assemblies\n    1 - short steel pipe\nMaking this would take decent familiarity with craft and decent familiarity with brains."
   },
@@ -1191,9 +1145,7 @@
     "version": 1,
     "added": "2026-12-07",
     "lastUpdated": "2026-12-07",
-    "tags": [
-      "unverified"
-    ],
+    "tags": ["unverified"],
     "sourceId": "maimais-black-book",
     "verbatim": "schematic for a buttbot.\nAn insanely detailed technical plan for a bizarre-looking little robot, consisting of a great number of expensive and complicated components. You're not quite sure, however, what the purpose of putting them together would be. Wait a second... someone seems to have defaced the schematic by drawing butts all over it.\nIt tells you how to make a buttbot with the following components:\n    2 - sortbots\n    1 - voicemask\n    1 - zero-point energy field generator\n    4 - genius brains\n    4 - plutonium rods\n    6 - butts\n    1 - resistor\nMaking this would take a complete mastery of craft, massive expertise in hack, and expertise in science.\nYou realize you'd have to make this on a particle accelerator bench."
   },
@@ -1259,9 +1211,7 @@
     "version": 1,
     "added": "2026-12-07",
     "lastUpdated": "2026-12-07",
-    "tags": [
-      "unverified"
-    ],
+    "tags": ["unverified"],
     "sourceId": "maimais-black-book",
     "verbatim": "schematic for a camcorder.\nA laminated sheet with instructions for making a camcorder:\nIt tells you how to make a camcorder with the following components:\n    2 - image sensors\n    4 - broken battery packs\n    1 - keypad circuit\n    5 - resistors\n    4 - capacitors\n    1 - circuit board\n    5 - diodes\n    1 - brick of quick-mold plastic\n    1 - broken LCD\nMaking this would take expertise in craft.\nYou realize you'd have to make this on an electronics workbench."
   }

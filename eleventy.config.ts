@@ -16,7 +16,7 @@ type PackageJson = {
 const require = createRequire(import.meta.url);
 const pkg = require('./package.json') as PackageJson;
 
-const pathPrefix = process.env.BASE_PATH ?? '/hellmoo/';
+const pathPrefix = process.env.BASE_PATH ?? '/hellmoo-wiki/';
 
 export default function eleventyConfig(eleventyConfigApi: EleventyConfigApi): void {
   eleventyConfigApi.addGlobalData('build', {

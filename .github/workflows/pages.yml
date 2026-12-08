@@ -28,7 +28,7 @@ jobs:
           node-version: '26'
 
       - name: Install Nub
-        run: npm install -g nub@0.10.0
+        run: npm install -g @nubjs/nub@0.10.0
 
       - name: Install dependencies
         run: nub install

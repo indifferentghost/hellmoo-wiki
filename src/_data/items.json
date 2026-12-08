@@ -736,5 +736,650 @@
     "name": "Viper 12mm Automatic Pistol",
     "description": "Referenced by schematics; full shard data pending.",
     "verbatim": ""
+  },
+  {
+    "id": "positronic-gps-unit",
+    "name": "positronic GPS unit",
+    "description": "positronic GPS unit (stub; details to be verified).",
+    "kind": "item",
+    "version": 1,
+    "added": "2026-12-07",
+    "lastUpdated": "2026-12-07",
+    "tags": [
+      "unverified",
+      "stub"
+    ],
+    "sourceId": "maimais-black-book",
+    "verbatim": ""
+  },
+  {
+    "id": "gps",
+    "name": "GPS",
+    "description": "GPS (stub; details to be verified).",
+    "kind": "component",
+    "version": 1,
+    "added": "2026-12-07",
+    "lastUpdated": "2026-12-07",
+    "tags": [
+      "unverified",
+      "stub"
+    ],
+    "sourceId": "maimais-black-book",
+    "verbatim": ""
+  },
+  {
+    "id": "confabulator",
+    "name": "confabulator",
+    "description": "confabulator (stub; details to be verified).",
+    "kind": "component",
+    "version": 1,
+    "added": "2026-12-07",
+    "lastUpdated": "2026-12-07",
+    "tags": [
+      "unverified",
+      "stub"
+    ],
+    "sourceId": "maimais-black-book",
+    "verbatim": ""
+  },
+  {
+    "id": "transistors",
+    "name": "transistors",
+    "description": "transistors (stub; details to be verified).",
+    "kind": "component",
+    "version": 1,
+    "added": "2026-12-07",
+    "lastUpdated": "2026-12-07",
+    "tags": [
+      "unverified",
+      "stub"
+    ],
+    "sourceId": "maimais-black-book",
+    "verbatim": ""
+  },
+  {
+    "id": "positronic-pk-illuminator",
+    "name": "positronic PK illuminator",
+    "description": "positronic PK illuminator (stub; details to be verified).",
+    "kind": "item",
+    "version": 1,
+    "added": "2026-12-07",
+    "lastUpdated": "2026-12-07",
+    "tags": [
+      "unverified",
+      "stub"
+    ],
+    "sourceId": "maimais-black-book",
+    "verbatim": ""
+  },
+  {
+    "id": "pk-illuminator",
+    "name": "PK illuminator",
+    "description": "PK illuminator (stub; details to be verified).",
+    "kind": "component",
+    "version": 1,
+    "added": "2026-12-07",
+    "lastUpdated": "2026-12-07",
+    "tags": [
+      "unverified",
+      "stub"
+    ],
+    "sourceId": "maimais-black-book",
+    "verbatim": ""
+  },
+  {
+    "id": "relays",
+    "name": "relays",
+    "description": "relays (stub; details to be verified).",
+    "kind": "component",
+    "version": 1,
+    "added": "2026-12-07",
+    "lastUpdated": "2026-12-07",
+    "tags": [
+      "unverified",
+      "stub"
+    ],
+    "sourceId": "maimais-black-book",
+    "verbatim": ""
+  },
+  {
+    "id": "thumper",
+    "name": "thumper",
+    "description": "thumper (stub; details to be verified).",
+    "kind": "item",
+    "version": 1,
+    "added": "2026-12-07",
+    "lastUpdated": "2026-12-07",
+    "tags": [
+      "unverified",
+      "stub"
+    ],
+    "sourceId": "maimais-black-book",
+    "verbatim": ""
+  },
+  {
+    "id": "small-loudspeakers",
+    "name": "small loudspeakers",
+    "description": "small loudspeakers (stub; details to be verified).",
+    "kind": "component",
+    "version": 1,
+    "added": "2026-12-07",
+    "lastUpdated": "2026-12-07",
+    "tags": [
+      "unverified",
+      "stub"
+    ],
+    "sourceId": "maimais-black-book",
+    "verbatim": ""
+  },
+  {
+    "id": "broken-battery-packs",
+    "name": "broken battery packs",
+    "description": "broken battery packs (stub; details to be verified).",
+    "kind": "component",
+    "version": 1,
+    "added": "2026-12-07",
+    "lastUpdated": "2026-12-07",
+    "tags": [
+      "unverified",
+      "stub"
+    ],
+    "sourceId": "maimais-black-book",
+    "verbatim": ""
+  },
+  {
+    "id": "short-lengths-of-copper-wire",
+    "name": "short lengths of copper wire",
+    "description": "short lengths of copper wire (stub; details to be verified).",
+    "kind": "component",
+    "version": 1,
+    "added": "2026-12-07",
+    "lastUpdated": "2026-12-07",
+    "tags": [
+      "unverified",
+      "stub"
+    ],
+    "sourceId": "maimais-black-book",
+    "verbatim": ""
+  },
+  {
+    "id": "emerald-lens",
+    "name": "emerald lens",
+    "description": "emerald lens (stub; details to be verified).",
+    "kind": "item",
+    "version": 1,
+    "added": "2026-12-07",
+    "lastUpdated": "2026-12-07",
+    "tags": [
+      "unverified",
+      "stub"
+    ],
+    "sourceId": "maimais-black-book",
+    "verbatim": ""
+  },
+  {
+    "id": "emerald",
+    "name": "emerald",
+    "description": "emerald (stub; details to be verified).",
+    "kind": "component",
+    "version": 1,
+    "added": "2026-12-07",
+    "lastUpdated": "2026-12-07",
+    "tags": [
+      "unverified",
+      "stub"
+    ],
+    "sourceId": "maimais-black-book",
+    "verbatim": ""
+  },
+  {
+    "id": "ruby-lens",
+    "name": "ruby lens",
+    "description": "ruby lens (stub; details to be verified).",
+    "kind": "item",
+    "version": 1,
+    "added": "2026-12-07",
+    "lastUpdated": "2026-12-07",
+    "tags": [
+      "unverified",
+      "stub"
+    ],
+    "sourceId": "maimais-black-book",
+    "verbatim": ""
+  },
+  {
+    "id": "ruby",
+    "name": "ruby",
+    "description": "ruby (stub; details to be verified).",
+    "kind": "component",
+    "version": 1,
+    "added": "2026-12-07",
+    "lastUpdated": "2026-12-07",
+    "tags": [
+      "unverified",
+      "stub"
+    ],
+    "sourceId": "maimais-black-book",
+    "verbatim": ""
+  },
+  {
+    "id": "sapphire-lens",
+    "name": "sapphire lens",
+    "description": "sapphire lens (stub; details to be verified).",
+    "kind": "item",
+    "version": 1,
+    "added": "2026-12-07",
+    "lastUpdated": "2026-12-07",
+    "tags": [
+      "unverified",
+      "stub"
+    ],
+    "sourceId": "maimais-black-book",
+    "verbatim": ""
+  },
+  {
+    "id": "sapphire",
+    "name": "sapphire",
+    "description": "sapphire (stub; details to be verified).",
+    "kind": "component",
+    "version": 1,
+    "added": "2026-12-07",
+    "lastUpdated": "2026-12-07",
+    "tags": [
+      "unverified",
+      "stub"
+    ],
+    "sourceId": "maimais-black-book",
+    "verbatim": ""
+  },
+  {
+    "id": "portal-box-receiver",
+    "name": "portal box receiver",
+    "description": "portal box receiver (stub; details to be verified).",
+    "kind": "item",
+    "version": 1,
+    "added": "2026-12-07",
+    "lastUpdated": "2026-12-07",
+    "tags": [
+      "unverified",
+      "stub"
+    ],
+    "sourceId": "maimais-black-book",
+    "verbatim": ""
+  },
+  {
+    "id": "titanium-plates",
+    "name": "titanium plates",
+    "description": "titanium plates (stub; details to be verified).",
+    "kind": "component",
+    "version": 1,
+    "added": "2026-12-07",
+    "lastUpdated": "2026-12-07",
+    "tags": [
+      "unverified",
+      "stub"
+    ],
+    "sourceId": "maimais-black-book",
+    "verbatim": ""
+  },
+  {
+    "id": "bricks-of-quick-mold-plastic",
+    "name": "bricks of quick-mold plastic",
+    "description": "bricks of quick-mold plastic (stub; details to be verified).",
+    "kind": "component",
+    "version": 1,
+    "added": "2026-12-07",
+    "lastUpdated": "2026-12-07",
+    "tags": [
+      "unverified",
+      "stub"
+    ],
+    "sourceId": "maimais-black-book",
+    "verbatim": ""
+  },
+  {
+    "id": "quartz-lens",
+    "name": "quartz lens",
+    "description": "quartz lens (stub; details to be verified).",
+    "kind": "item",
+    "version": 1,
+    "added": "2026-12-07",
+    "lastUpdated": "2026-12-07",
+    "tags": [
+      "unverified",
+      "stub"
+    ],
+    "sourceId": "maimais-black-book",
+    "verbatim": ""
+  },
+  {
+    "id": "bat-wings",
+    "name": "bat wings",
+    "description": "bat wings (stub; details to be verified).",
+    "kind": "component",
+    "version": 1,
+    "added": "2026-12-07",
+    "lastUpdated": "2026-12-07",
+    "tags": [
+      "unverified",
+      "stub"
+    ],
+    "sourceId": "maimais-black-book",
+    "verbatim": ""
+  },
+  {
+    "id": "titanium-bars",
+    "name": "titanium bars",
+    "description": "titanium bars (stub; details to be verified).",
+    "kind": "component",
+    "version": 1,
+    "added": "2026-12-07",
+    "lastUpdated": "2026-12-07",
+    "tags": [
+      "unverified",
+      "stub"
+    ],
+    "sourceId": "maimais-black-book",
+    "verbatim": ""
+  },
+  {
+    "id": "vines",
+    "name": "vines",
+    "description": "vines (stub; details to be verified).",
+    "kind": "component",
+    "version": 1,
+    "added": "2026-12-07",
+    "lastUpdated": "2026-12-07",
+    "tags": [
+      "unverified",
+      "stub"
+    ],
+    "sourceId": "maimais-black-book",
+    "verbatim": ""
+  },
+  {
+    "id": "monowire-serrator",
+    "name": "monowire serrator",
+    "description": "monowire serrator (stub; details to be verified).",
+    "kind": "component",
+    "version": 1,
+    "added": "2026-12-07",
+    "lastUpdated": "2026-12-07",
+    "tags": [
+      "unverified",
+      "stub"
+    ],
+    "sourceId": "maimais-black-book",
+    "verbatim": ""
+  },
+  {
+    "id": "length-of-rusty-razor-ribbon",
+    "name": "length of rusty razor ribbon",
+    "description": "length of rusty razor ribbon (stub; details to be verified).",
+    "kind": "component",
+    "version": 1,
+    "added": "2026-12-07",
+    "lastUpdated": "2026-12-07",
+    "tags": [
+      "unverified",
+      "stub"
+    ],
+    "sourceId": "maimais-black-book",
+    "verbatim": ""
+  },
+  {
+    "id": "butane-flame-kit",
+    "name": "butane flame kit",
+    "description": "butane flame kit (stub; details to be verified).",
+    "kind": "item",
+    "version": 1,
+    "added": "2026-12-07",
+    "lastUpdated": "2026-12-07",
+    "tags": [
+      "unverified",
+      "stub"
+    ],
+    "sourceId": "maimais-black-book",
+    "verbatim": ""
+  },
+  {
+    "id": "piezoelectric-ignition-circuits",
+    "name": "piezoelectric ignition circuits",
+    "description": "piezoelectric ignition circuits (stub; details to be verified).",
+    "kind": "component",
+    "version": 1,
+    "added": "2026-12-07",
+    "lastUpdated": "2026-12-07",
+    "tags": [
+      "unverified",
+      "stub"
+    ],
+    "sourceId": "maimais-black-book",
+    "verbatim": ""
+  },
+  {
+    "id": "liquid-reservoir-assemblies",
+    "name": "liquid reservoir assemblies",
+    "description": "liquid reservoir assemblies (stub; details to be verified).",
+    "kind": "component",
+    "version": 1,
+    "added": "2026-12-07",
+    "lastUpdated": "2026-12-07",
+    "tags": [
+      "unverified",
+      "stub"
+    ],
+    "sourceId": "maimais-black-book",
+    "verbatim": ""
+  },
+  {
+    "id": "buttbot",
+    "name": "buttbot",
+    "description": "buttbot (stub; details to be verified).",
+    "kind": "item",
+    "version": 1,
+    "added": "2026-12-07",
+    "lastUpdated": "2026-12-07",
+    "tags": [
+      "unverified",
+      "stub"
+    ],
+    "sourceId": "maimais-black-book",
+    "verbatim": ""
+  },
+  {
+    "id": "sortbots",
+    "name": "sortbots",
+    "description": "sortbots (stub; details to be verified).",
+    "kind": "component",
+    "version": 1,
+    "added": "2026-12-07",
+    "lastUpdated": "2026-12-07",
+    "tags": [
+      "unverified",
+      "stub"
+    ],
+    "sourceId": "maimais-black-book",
+    "verbatim": ""
+  },
+  {
+    "id": "voicemask",
+    "name": "voicemask",
+    "description": "voicemask (stub; details to be verified).",
+    "kind": "component",
+    "version": 1,
+    "added": "2026-12-07",
+    "lastUpdated": "2026-12-07",
+    "tags": [
+      "unverified",
+      "stub"
+    ],
+    "sourceId": "maimais-black-book",
+    "verbatim": ""
+  },
+  {
+    "id": "zero-point-energy-field-generator",
+    "name": "zero-point energy field generator",
+    "description": "zero-point energy field generator (stub; details to be verified).",
+    "kind": "component",
+    "version": 1,
+    "added": "2026-12-07",
+    "lastUpdated": "2026-12-07",
+    "tags": [
+      "unverified",
+      "stub"
+    ],
+    "sourceId": "maimais-black-book",
+    "verbatim": ""
+  },
+  {
+    "id": "genius-brains",
+    "name": "genius brains",
+    "description": "genius brains (stub; details to be verified).",
+    "kind": "component",
+    "version": 1,
+    "added": "2026-12-07",
+    "lastUpdated": "2026-12-07",
+    "tags": [
+      "unverified",
+      "stub"
+    ],
+    "sourceId": "maimais-black-book",
+    "verbatim": ""
+  },
+  {
+    "id": "plutonium-rods",
+    "name": "plutonium rods",
+    "description": "plutonium rods (stub; details to be verified).",
+    "kind": "component",
+    "version": 1,
+    "added": "2026-12-07",
+    "lastUpdated": "2026-12-07",
+    "tags": [
+      "unverified",
+      "stub"
+    ],
+    "sourceId": "maimais-black-book",
+    "verbatim": ""
+  },
+  {
+    "id": "butts",
+    "name": "butts",
+    "description": "butts (stub; details to be verified).",
+    "kind": "component",
+    "version": 1,
+    "added": "2026-12-07",
+    "lastUpdated": "2026-12-07",
+    "tags": [
+      "unverified",
+      "stub"
+    ],
+    "sourceId": "maimais-black-book",
+    "verbatim": ""
+  },
+  {
+    "id": "resistor",
+    "name": "resistor",
+    "description": "resistor (stub; details to be verified).",
+    "kind": "component",
+    "version": 1,
+    "added": "2026-12-07",
+    "lastUpdated": "2026-12-07",
+    "tags": [
+      "unverified",
+      "stub"
+    ],
+    "sourceId": "maimais-black-book",
+    "verbatim": ""
+  },
+  {
+    "id": "camcorder",
+    "name": "camcorder",
+    "description": "camcorder (stub; details to be verified).",
+    "kind": "item",
+    "version": 1,
+    "added": "2026-12-07",
+    "lastUpdated": "2026-12-07",
+    "tags": [
+      "unverified",
+      "stub"
+    ],
+    "sourceId": "maimais-black-book",
+    "verbatim": ""
+  },
+  {
+    "id": "image-sensors",
+    "name": "image sensors",
+    "description": "image sensors (stub; details to be verified).",
+    "kind": "component",
+    "version": 1,
+    "added": "2026-12-07",
+    "lastUpdated": "2026-12-07",
+    "tags": [
+      "unverified",
+      "stub"
+    ],
+    "sourceId": "maimais-black-book",
+    "verbatim": ""
+  },
+  {
+    "id": "resistors",
+    "name": "resistors",
+    "description": "resistors (stub; details to be verified).",
+    "kind": "component",
+    "version": 1,
+    "added": "2026-12-07",
+    "lastUpdated": "2026-12-07",
+    "tags": [
+      "unverified",
+      "stub"
+    ],
+    "sourceId": "maimais-black-book",
+    "verbatim": ""
+  },
+  {
+    "id": "capacitors",
+    "name": "capacitors",
+    "description": "capacitors (stub; details to be verified).",
+    "kind": "component",
+    "version": 1,
+    "added": "2026-12-07",
+    "lastUpdated": "2026-12-07",
+    "tags": [
+      "unverified",
+      "stub"
+    ],
+    "sourceId": "maimais-black-book",
+    "verbatim": ""
+  },
+  {
+    "id": "circuit-board",
+    "name": "circuit board",
+    "description": "circuit board (stub; details to be verified).",
+    "kind": "component",
+    "version": 1,
+    "added": "2026-12-07",
+    "lastUpdated": "2026-12-07",
+    "tags": [
+      "unverified",
+      "stub"
+    ],
+    "sourceId": "maimais-black-book",
+    "verbatim": ""
+  },
+  {
+    "id": "diodes",
+    "name": "diodes",
+    "description": "diodes (stub; details to be verified).",
+    "kind": "component",
+    "version": 1,
+    "added": "2026-12-07",
+    "lastUpdated": "2026-12-07",
+    "tags": [
+      "unverified",
+      "stub"
+    ],
+    "sourceId": "maimais-black-book",
+    "verbatim": ""
   }
 ]

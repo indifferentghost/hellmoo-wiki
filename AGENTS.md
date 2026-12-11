@@ -12,6 +12,8 @@ Guidance for coding agents working in this repository.
 
 This project uses **[Nub](https://github.com/nubjs/nub)** (`packageManager: nub@0.10.0`). Do **not** use npm, yarn, pnpm, or bun commands.
 
+- **Node:** use Node **26** (`.nvmrc` / `engines` specify `26.14.0`). If `node -v` shows something else (e.g. a local alpha), run commands with Node 26 (e.g. `fnm use 26` / `nvm use 26`) before debugging tool issues.
+
 Common commands:
 
 ```sh
@@ -58,7 +60,6 @@ Current:
 │   ├── assets/scripts/main.ts   # Client entry (HTMX import)
 │   ├── assets/styles/main.css   # Site styles
 │   ├── items/                   # Item list + generated item pages
-│   ├── recipes/                 # Recipe pages (planned)
 │   ├── schematics/              # Schematic list + generated schematic pages
 │   ├── fragments/               # Static HTMX fragment outputs (planned)
 │   └── index.njk                # Home page
@@ -81,6 +82,6 @@ Current:
 - GitHub Pages project base path defaults to `/hellmoo/` (`BASE_PATH` env overrides). Use Eleventy `url` filter for page links; keep Vite-handled asset paths plain (`/assets/...`) so Vite rewrites them with the base.
 - HTMX is loaded from `src/assets/scripts/main.ts` for progressive enhancement. Prefer static HTML/fragments (build-time generated) over client-only behavior.
 - Styling uses Open Props tokens (granular imports) plus a small Tachyons-style utility layer. `scripts/generate-css.ts` exports `buildCss()`; a Vite plugin in `eleventy.config.ts` virtualizes `./utilities.generated.css` so utilities are generated inside the Vite/Rolldown bundle (no on-disk generated CSS file). `src/assets/styles/main.css` imports the virtual utilities and contains theme/base/component styles.
-- Content model: shard-backed Items/Recipes/Schematics stored as GitHub flatfiles in `src/_data/*.json` with `version`, `added`, `lastUpdated`, extracted fields, `tags` (e.g. `unverified`), `sourceId` (resource ref), and `verbatim` source text. Schematics and items have separate pages (`/schematics/<id>/`, `/items/<slug>/`); component/makes refs link to item pages. Missing refs should become stubs.
+- Content model: shard-backed Items/Schematics stored as GitHub flatfiles in `src/_data/*.json` with `version`, `added`, `lastUpdated`, extracted fields, `tags` (e.g. `unverified`), `sourceId` (resource ref), and `verbatim` source text. Schematics and items have separate pages (`/schematics/<id>/`, `/items/<slug>/`); component/makes refs link to item pages. Missing refs should become stubs.
 
 When adding new tech, framework, tooling, or project structure, update `README.md` with the relevant tech/structure/commands (and update this file when agent workflow or conventions change).

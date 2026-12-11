@@ -13,7 +13,7 @@ eleventyComputed:
 <article>
   <p class="eyebrow mt0"><a href="{{ '/items/' | url }}">Items</a></p>
   <h1 class="f1 mt2 mb0">{{ item.name }}</h1>
-  <p class="lede measure-wide f3 muted mt3">{{ item.description }}</p>
+  <p class="lede f3 muted mt3">{{ item.description }}</p>
 
   {% if item.tags and item.tags.length %}
   <ul class="list pa0 mt3 mb0 flex flex-wrap gap-2" aria-label="Tags">

@@ -19,7 +19,7 @@ eleventyComputed:
       <span class="db f1">{{ schematic.titleSubject or schematic.name }}</span>
     </span>
   </h1>
-  <p class="lede measure-wide f3 muted mt3">{{ schematic.description }}</p>
+  <p class="lede f3 muted mt3">{{ schematic.description }}</p>
 
   {% if schematic.tags and schematic.tags.length %}
   <ul class="list pa0 mt3 mb0 flex flex-wrap gap-2" aria-label="Tags">
@@ -111,6 +111,7 @@ eleventyComputed:
       line-height: 0.95;
       flex: 0 0 auto;
       margin-top: 0.05em;
+      margin-left: calc(-1ch - var(--size-2));
     }
 
     .schematic-title-text {

@@ -22,6 +22,8 @@
     "dev": "eleventy --serve --config=eleventy.config.ts",
     "build": "eleventy --config=eleventy.config.ts",
     "preview": "vite preview --outDir _site",
+    "baml:generate": "baml-cli generate",
+    "extract:schematics": "node --experimental-strip-types scripts/extract-schematics.ts",
     "test": "vitest run",
     "start": "nub index.ts",
     "lint": "biome lint .",
@@ -43,6 +45,7 @@
     "vitest": "^5.1.2"
   },
   "dependencies": {
+    "@boundaryml/baml": "^0.226.3",
     "htmx.org": "^2.0.11",
     "open-props": "^1.7.23"
   }

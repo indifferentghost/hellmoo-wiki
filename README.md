@@ -70,7 +70,6 @@ src/
     scripts/       # Client TS (HTMX entry)
     styles/        # CSS (Open Props + theme/components; utilities virtualized)
   items/           # Item list + generated item pages
-  recipes/         # Recipe reference pages (planned)
   schematics/      # Schematic list + generated schematic pages
   fragments/       # Static HTML fragments for HTMX swaps (planned)
   index.njk        # Home page

@@ -51,6 +51,10 @@ body {
   line-height: 1.6;
 }
 
+:where(h1, h2, h3, h4, h5, h6, p, ul, ol, dl, li, dd, figcaption, blockquote, small) {
+  max-inline-size: none;
+}
+
 ::selection {
   background: var(--stone-2);
   color: var(--stone-12);
@@ -81,11 +85,15 @@ h3 {
 h1::before {
   content: "# ";
   color: var(--term-green);
+  display: inline-block;
+  margin-left: -2ch;
 }
 
 h2::before {
   content: "## ";
   color: var(--term-green);
+  display: inline-block;
+  margin-left: -3ch;
 }
 
 details summary {
@@ -108,7 +116,7 @@ details summary:hover {
   border: 1px solid var(--term-yellow);
 }
 
-.lede { max-width: 72ch; color: var(--stone-4); }
+.lede { color: var(--stone-4); }
 .lede::before { content: "> "; color: var(--term-green); }
 
 .eyebrow { font-size: var(--font-size-0); color: var(--site-muted); }
